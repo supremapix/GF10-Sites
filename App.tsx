@@ -545,6 +545,37 @@ function Curitiba() {
           </a>
         </aside>
       </section>
+      <section className="wrap split section" aria-labelledby="comparar-propostas">
+        <div>
+          <p className="eyebrow">Antes de contratar</p>
+          <h2 id="comparar-propostas">Como comparar propostas para o seu site</h2>
+          <p>
+            Imagine duas propostas para uma empresa de manutenção em Curitiba.
+            A primeira prevê uma página sobre o serviço e um botão de orçamento.
+            A segunda prevê páginas por serviço, exemplos de trabalhos e um
+            formulário que encaminha o pedido à equipe. Mesmo para a mesma
+            empresa, elas resolvem problemas diferentes. Compare o que o cliente
+            conseguirá fazer ao abrir cada versão no celular.
+          </p>
+          <p>
+            Na conversa com a GF10, conte se é um site novo ou se já usa um
+            endereço, e indique a primeira ação que o site precisa facilitar.
+            Assim é possível discutir o que entra no lançamento e o que pode
+            ficar para uma etapa posterior.
+          </p>
+        </div>
+        <aside className="note">
+          <h3>Peça as respostas por escrito</h3>
+          <ul>
+            <li>Quais páginas entram na primeira versão e quem prepara os textos e as fotos?</li>
+            <li>Como será testado o envio de um pedido no celular antes de publicar?</li>
+            <li>O que é pago na entrega, o que se renova e quem mantém os acessos?</li>
+          </ul>
+          <a href="/guias/quanto-custa-criar-um-site">
+            Leia o guia para comparar orçamentos <Arrow />
+          </a>
+        </aside>
+      </section>
       <section className="section wrap">
         <p className="eyebrow">Guia territorial / 75 bairros</p>
         <h2>Curitiba, organizada por regional.</h2>
