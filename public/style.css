@@ -1028,6 +1028,25 @@ html {
   color: #020617;
   border-color: #10b981;
 }
+.floating-actions > .community-action {
+  background: #2053c6;
+  border-color: #2053c6;
+  color: #fff;
+  text-align: left;
+}
+.community-action svg {
+  flex: none;
+}
+.community-action small {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 400;
+  margin-top: 2px;
+}
+.community-action:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
 .floating-actions button[hidden] {
   display: none;
 }
@@ -1169,6 +1188,12 @@ body:has(#share-dialog[open]) {
     font-size: 0.8rem;
     gap: 6px;
     min-width: 0;
+  }
+  html:has(.community-action) {
+    --dock-height: calc(148px + env(safe-area-inset-bottom));
+  }
+  .floating-actions > .community-action {
+    flex-basis: 100%;
   }
   #share-dialog {
     padding: 20px;

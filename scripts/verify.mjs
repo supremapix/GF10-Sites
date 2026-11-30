@@ -65,6 +65,13 @@ for (const [path, html] of documents) {
   );
   assert.equal($("script[src]").attr("src"), "/share.js");
   assert.equal($(".floating-actions").length, 1);
+  const community = $(".floating-actions .community-action");
+  assert.equal(community.length, isCwb ? 0 : 1, `${path}: community placement`);
+  if (!isCwb) {
+    assert.equal(community.attr("href"), "https://profile.google/@canalsupremavideos");
+    assert.equal(community.attr("rel"), "noopener noreferrer");
+    assert(community.text().includes("Mais de 50 mil seguidores nas redes"));
+  }
   assert.equal($("#share-dialog [data-network]").length, 6);
   if (
     path === "/criacao-de-sites-curitiba" ||
