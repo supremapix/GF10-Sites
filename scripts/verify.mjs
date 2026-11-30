@@ -37,6 +37,7 @@ let links = 0,
   whatsapps = 0;
 for (const [path, html] of documents) {
   const $ = load(html);
+  const isCwb = routesByPath.get(path).kind === "cwb";
   assert.equal($("h1").length, 1, `${path}: h1`);
   assert.equal($("main").length, 1);
   assert.equal($("html").attr("lang"), "pt-BR");
@@ -55,7 +56,7 @@ for (const [path, html] of documents) {
   );
   assert.equal(
     $('meta[property="og:image"]').attr("content"),
-    "https://www.gf10.com.br/og/gf10.jpg",
+    isCwb ? "https://www.cwbcomunicacaovisual.com.br/assets/images/og-cwb-social.png" : "https://www.gf10.com.br/og/gf10.jpg",
   );
   assert.equal(
     $('script:not([type="application/ld+json"])').length,
@@ -120,7 +121,7 @@ for (const [path, html] of documents) {
     links++;
     if (href.startsWith("https://wa.me/")) {
       const u = new URL(href);
-      assert.equal(u.pathname, "/5541992721004");
+      assert.equal(u.pathname, isCwb ? "/5541995304757" : "/5541992721004");
       assert(u.searchParams.get("text")?.length > 30);
       whatsapps++;
       continue;
@@ -138,8 +139,26 @@ for (const [path, html] of documents) {
     assert($(img).attr("alt") !== undefined);
     assert($(img).attr("width"));
     assert($(img).attr("height"));
-    await stat("dist" + $(img).attr("src"));
+    const src = $(img).attr("src");
+    if (src.startsWith("/")) await stat("dist" + src);
+    else assert(isCwb && [
+      "https://www.cwbcomunicacaovisual.com.br/assets/images/frota-entregas-plotagem.jpg",
+      "https://cwbgrafica.servicosnobairro.com.br/images/servicos/impressos.jpg",
+    ].includes(src), path + ": unexpected external image");
   }
+}
+const cwb = routes.filter(r => r.kind === "cwb");
+assert.equal(cwb.length, 717, "CWB: ficha, 29 municípios e 687 bairros/localidades");
+assert.equal(cwb.filter(r => r.path.split("/").length === 4).length, 29);
+assert.equal(cwb.filter(r => !r.noindex).length, 7);
+for (const r of cwb) {
+  const $ = load(documents.get(r.path));
+  assert($("#cwb-cobertura").length && $("#cwb-orcamento").length);
+  assert($("main").text().includes("a CWB é a responsável"));
+  assert(!documents.get(r.path).includes("5541992721004"));
+  const graph = JSON.parse($('script[type="application/ld+json"]').text())["@graph"];
+  const listing = graph.find(x => x["@type"] === "LocalBusiness");
+  assert.equal(listing.address.addressLocality, "Curitiba");
 }
 const sitemap = load(await readFile("dist/sitemap.xml", "utf8"), { xml: true });
 assert.equal(

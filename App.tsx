@@ -15,6 +15,7 @@ import {
   neighborhoodPath,
 } from "./components/Territory";
 import FloatingActions from "./components/FloatingActions";
+import CwbPartner, { cwbBase, cwbPages, cwbWhatsapp, cwbDisplay } from "./components/CwbPartner";
 import GuideCartoon from "./components/GuideCartoon";
 import LocalSiteSteps, { type Mode } from "./components/LocalSiteSteps";
 import { startSlug, startRelatedLinks, startingGuides } from "./data/starting-guides";
@@ -30,6 +31,7 @@ export type Page = {
   noindex?: boolean;
 };
 export const pages: Page[] = [
+  ...cwbPages,
   ...nationalUnits.map(({ unit, collection, path }) => ({
     path,
     title: `${unit.name}, ${collection.name}: referência territorial | GF10`,
@@ -198,14 +200,19 @@ function Header({ page }: { page: Page }) {
           <a href="/criacao-de-sites-brasil">Brasil</a>
           <a href="/guias">Blog e guias</a>
         </nav>
-        <a className="header-contact" href={whatsapp(page.title)}>
-          WhatsApp <Arrow />
+        <a className="header-contact" href={page.kind === "cwb" ? cwbWhatsapp(page.key) : whatsapp(page.title)}>
+          {page.kind === "cwb" ? "WhatsApp da CWB" : "WhatsApp"} <Arrow />
         </a>
       </header>
     </>
   );
 }
 function Footer({ page }: { page: Page }) {
+  if (page.kind === "cwb") return <footer className="footer"><div className="wrap footer-grid">
+    <a className="brand" href="/">GF10<small>Suprema Sites Express</small></a>
+    <p>Ficha divulgada pela GF10. O orçamento e a execução dos serviços são de responsabilidade da CWB Comunicação Visual.</p>
+    <div><a href={cwbWhatsapp(page.key)}>WhatsApp da CWB {cwbDisplay}</a><br /><a href={cwbBase}>Ficha da CWB</a><br /><a href="/sitemap">Mapa do site</a></div>
+  </div></footer>;
   return (
     <>
       <section
@@ -853,6 +860,9 @@ function EditorialPage({
 export default function App({ page }: { page: Page }) {
   let body;
   switch (page.kind) {
+    case "cwb":
+      body = <CwbPartner pageKey={page.key ?? ""} />;
+      break;
     case "territory":
       body = <NationalTerritoryPage unitKey={page.key!} />;
       break;
@@ -979,6 +989,17 @@ export default function App({ page }: { page: Page }) {
           </div>
         )}
         {body}
+        {["home", "curitiba", "neighborhood"].includes(page.kind) && (() => {
+          const placePath = cwbBase + "/curitiba/" + (page.key === "cidade-industrial" ? "cidade-industrial-de-curitiba" : page.key ?? "");
+          const href = page.kind === "neighborhood" && cwbPages.some(p => p.path === placePath)
+            ? placePath : page.kind === "curitiba" ? cwbBase + "/curitiba" : cwbBase;
+          return <section className="wrap section" aria-labelledby="cwb-divulgacao"><div className="note">
+            <p className="eyebrow">Empresa divulgada pela GF10</p>
+            <h2 id="cwb-divulgacao">CWB Comunicação Visual</h2>
+            <p>Fachadas, plotagens e impressos. Consulte orçamento e atendimento diretamente com a CWB.</p>
+            <a href={href}>Conheça a CWB e consulte sua região →</a>
+          </div></section>;
+        })()}
         {page.kind === "curitiba" && <CuritibaDirectory />}
         {page.kind === "brasil" && <CapitalDirectory />}
         <LocalGuideForPage page={page} />
@@ -1021,7 +1042,7 @@ export default function App({ page }: { page: Page }) {
         )}
       </main>
       <Footer page={page} />
-      <FloatingActions title={page.title} />
+      <FloatingActions title={page.title} contactHref={page.kind === "cwb" ? cwbWhatsapp(page.key) : undefined} contactName={page.kind === "cwb" ? "CWB" : "GF10"} />
     </>
   );
 }

@@ -1,7 +1,7 @@
 import React from "react";
 import { whatsapp } from "../data/site";
 
-export default function FloatingActions({ title }: { title: string }) {
+export default function FloatingActions({ title, contactHref, contactName = "GF10" }: { title: string; contactHref?: string; contactName?: string }) {
   return (
     <>
       <nav className="floating-actions" aria-label="Contato e compartilhamento">
@@ -15,8 +15,8 @@ export default function FloatingActions({ title }: { title: string }) {
           <span aria-hidden="true">↗</span> Compartilhar
         </button>
         <a
-          href={whatsapp(title)}
-          aria-label="Conversar com a GF10 pelo WhatsApp"
+          href={contactHref ?? whatsapp(title)}
+          aria-label={`Conversar com a ${contactName} pelo WhatsApp`}
         >
           <svg
             aria-hidden="true"
