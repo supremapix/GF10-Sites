@@ -1,7 +1,7 @@
 import React from "react";
 import territory from "../data/cwb-coverage.json";
 
-type Place = { name: string; slug: string; ibge?: string; source?: string };
+type Place = { name: string; slug: string; ibge?: string; source?: string; geoSource?: string; official?: boolean };
 type City = { name: string; slug: string; source: string | null; places: Place[] };
 const cities: City[] = territory;
 
@@ -94,9 +94,10 @@ export default function CwbPartner({ pageKey }: { pageKey: string }) {
         <p>{source ? "A CWB possui uma página de referência para este recorte. Confirme escopo, entrega e instalação com a equipe." : "Esta é uma referência territorial para facilitar a consulta à CWB. Confirme a disponibilidade pelo CEP antes de planejar entrega ou instalação."}</p>
         {source && <p><a href={source}>Consultar esta região no site da CWB →</a></p>}
         {p?.ibge && <p>Código do bairro: <a href={ibge}>{p.ibge} na malha do IBGE (Censo 2022)</a>.</p>}
-        {p && !p.ibge && <p>Localidade apresentada pela CWB; a classificação administrativa pode variar conforme o município.</p>}
+        {p?.geoSource && <p><a href={p.geoSource}>{p.official ? "Consultar a fonte do bairro" : "Consultar a referência territorial"}</a>. O nome no diretório não indica filial nem garante atendimento.</p>}
+        {p && !p.ibge && !p.geoSource && <p>Localidade apresentada pela CWB; a classificação administrativa pode variar conforme o município.</p>}
         {p && <p><a href={cityPath(c)}>Ver o diretório de {c.name} →</a></p>}
-        {!p && (other.length > 0 ? <><p>Referências do IBGE e do site da CWB; a lista pode não incluir todos os nomes usados no município.</p><ul className="map-list">{other.map(x => <li key={x.slug}><a href={placePath(c,x)}>{x.name}</a></li>)}</ul></> : <p>A lista de bairros deste município ainda não foi verificada.</p>)}
+        {!p && (other.length > 0 ? <><p>O diretório reúne bairros oficiais e outras localidades documentadas. A classificação e a fonte aparecem em cada ficha; o levantamento não é um cadastro oficial de todos os nomes locais.</p><ul className="map-list">{other.map(x => <li key={x.slug}><a href={placePath(c,x)}>{x.name}</a></li>)}</ul></> : <p>A lista de bairros deste município ainda não foi verificada.</p>)}
       </>}
     </section>
     <section className="wrap section" aria-labelledby="cwb-orcamento">

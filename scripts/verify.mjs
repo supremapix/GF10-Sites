@@ -148,7 +148,8 @@ for (const [path, html] of documents) {
   }
 }
 const cwb = routes.filter(r => r.kind === "cwb");
-assert.equal(cwb.length, 307, "CWB: ficha, 29 municípios e 277 bairros/localidades");
+assert.equal(cwb.length, 717, "CWB: ficha, 29 municípios e 687 bairros/localidades");
+assert.equal(cwb.filter(r => r.path.split("/").length === 4).length, 29);
 assert.equal(cwb.filter(r => !r.noindex).length, 7);
 for (const r of cwb) {
   const $ = load(documents.get(r.path));
