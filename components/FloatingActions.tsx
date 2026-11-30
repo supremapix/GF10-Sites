@@ -4,7 +4,20 @@ import { whatsapp } from "../data/site";
 export default function FloatingActions({ title, contactHref, contactName = "GF10" }: { title: string; contactHref?: string; contactName?: string }) {
   return (
     <>
-      <nav className="floating-actions" aria-label="Contato e compartilhamento">
+      <nav className="floating-actions" aria-label={contactName === "GF10" ? "Atalhos GF10" : "Contato e compartilhamento"}>
+        {contactName === "GF10" && (
+          <a className="community-action" href="https://profile.google/@canalsupremavideos" target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+              <circle cx="9" cy="8" r="3" />
+              <path d="M3 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2M16 5a3 3 0 0 1 0 6m5 9v-2a4 4 0 0 0-3-4" />
+            </svg>
+            <span>
+              Comunidade Suprema
+              <small>Mais de 50 mil seguidores nas redes</small>
+              <span className="sr-only"> (abre em nova aba)</span>
+            </span>
+          </a>
+        )}
         <button
           id="share-open"
           type="button"
