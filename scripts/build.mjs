@@ -10,6 +10,7 @@ const vite = await createServer({
 try {
   const { default: App, pages } = await vite.ssrLoadModule("/App.tsx");
   const { SITE_URL } = await vite.ssrLoadModule("/data/site.ts");
+  const { cwbOfficial, cwbOg } = await vite.ssrLoadModule("/components/CwbPartner.tsx");
   const { startingGuides } = await vite.ssrLoadModule("/data/starting-guides.ts");
   const escape = (s) =>
     s
@@ -20,6 +21,9 @@ try {
   await cp("public", "dist", { recursive: true });
   for (const page of pages) {
     const url = SITE_URL + page.path;
+    const isCwb = page.kind === "cwb";
+    const ogImage = isCwb ? cwbOg : SITE_URL + "/og/gf10.jpg";
+    const ogAlt = isCwb ? "CWB Comunicação Visual — perfil divulgado pela GF10" : "GF10 — criação de sites em Curitiba e no Brasil. WhatsApp para conversar sobre seu projeto.";
     const graph = [
       {
         "@type": "Organization",
@@ -46,7 +50,15 @@ try {
         description: page.description,
         inLanguage: "pt-BR",
         isPartOf: { "@id": SITE_URL + "/#website" },
+        ...(isCwb ? {about: {"@id": cwbOfficial + "/#empresa"}} : {}),
       });
+    if (isCwb) graph.push({
+      "@type": "LocalBusiness", "@id": cwbOfficial + "/#empresa",
+      name: "CWB Comunicação Visual", url: cwbOfficial + "/",
+      telephone: "+55 41 99530-4757", email: "contato@cwbcomunicacaovisual.com.br",
+      address: {"@type": "PostalAddress", streetAddress: "Rua Augusto Heyn, 135, Tatuquara",
+        addressLocality: "Curitiba", addressRegion: "PR", postalCode: "81470-265", addressCountry: "BR"},
+    });
     if (page.kind === "guide" && startingGuides.some((g) => g.slug === page.key))
       graph.push({
         "@type": "Article",
@@ -59,7 +71,7 @@ try {
         inLanguage: "pt-BR",
         image: SITE_URL + "/og/gf10.jpg",
       });
-    const html = `<!doctype html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="format-detection" content="telephone=no"><title>${escape(page.title)}</title><meta name="description" content="${escape(page.description)}"><meta name="robots" content="${page.kind === "404" || page.noindex ? "noindex,follow" : "index,follow,max-image-preview:large"}"><link rel="canonical" href="${url}"><meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="GF10 / Suprema Sites Express"><meta property="og:title" content="${escape(page.title)}"><meta property="og:description" content="${escape(page.description)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE_URL}/og/gf10.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="GF10 — criação de sites em Curitiba e no Brasil. WhatsApp para conversar sobre seu projeto."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${escape(page.title)}"><meta name="twitter:description" content="${escape(page.description)}"><meta name="twitter:image" content="${SITE_URL}/og/gf10.jpg"><meta name="theme-color" content="#020617"><link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96"><link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180"><meta name="apple-mobile-web-app-title" content="GF10 Sites"><link rel="manifest" href="/site.webmanifest"><link rel="stylesheet" href="/style.css"><script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replaceAll("<", "\\u003c")}</script></head><body>${renderToStaticMarkup(React.createElement(App, { page }))}<script src="/share.js" defer></script></body></html>`;
+    const html = `<!doctype html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="format-detection" content="telephone=no"><title>${escape(page.title)}</title><meta name="description" content="${escape(page.description)}"><meta name="robots" content="${page.kind === "404" || page.noindex ? "noindex,follow" : "index,follow,max-image-preview:large"}"><link rel="canonical" href="${url}"><meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="GF10 / Suprema Sites Express"><meta property="og:title" content="${escape(page.title)}"><meta property="og:description" content="${escape(page.description)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${ogImage}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${escape(ogAlt)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${escape(page.title)}"><meta name="twitter:description" content="${escape(page.description)}"><meta name="twitter:image" content="${ogImage}"><meta name="theme-color" content="#020617"><link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96"><link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180"><meta name="apple-mobile-web-app-title" content="GF10 Sites"><link rel="manifest" href="/site.webmanifest"><link rel="stylesheet" href="/style.css"><script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replaceAll("<", "\\u003c")}</script></head><body>${renderToStaticMarkup(React.createElement(App, { page }))}<script src="/share.js" defer></script></body></html>`;
     const target =
       page.path === "/" ? "dist/index.html" : `dist${page.path}.html`;
     await mkdir(resolve(target, ".."), { recursive: true });
