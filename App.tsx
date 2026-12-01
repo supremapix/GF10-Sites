@@ -371,6 +371,14 @@ function Home() {
           <span>Contato pelo WhatsApp</span>
         </div>
       </div>
+      <section className="section wrap" id="familia-flix" aria-labelledby="familia-flix-title">
+        <div className="section-heading">
+          <p className="eyebrow">Portfólio da Suprema · Projeto em destaque</p>
+          <h2 id="familia-flix-title">Família Flix</h2>
+          <p>Site de vendas com identidade própria, comparação de planos e atendimento pelo WhatsApp, criado pela Suprema Mídia.</p>
+          <a className="text-link" href="https://familiaflix.site1.digital/" target="_blank" rel="noopener noreferrer">Conhecer o projeto Família Flix <Arrow /></a>
+        </div>
+      </section>
       <section className="section wrap" id="servicos">
         <div className="section-heading">
           <p className="eyebrow">01 / Soluções</p>
