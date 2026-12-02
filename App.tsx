@@ -379,6 +379,27 @@ function Home() {
           <a className="text-link" href="https://familiaflix.site1.digital/" target="_blank" rel="noopener noreferrer">Conhecer o projeto Família Flix <Arrow /></a>
         </div>
       </section>
+      <section className="section wrap" id="portfolio" aria-labelledby="portfolio-title">
+        <div className="section-heading">
+          <p className="eyebrow">Portfólio da Suprema · Sites publicados</p>
+          <h2 id="portfolio-title">Conheça outros projetos</h2>
+          <p>Do espaço de eventos à consultoria de consórcios, cada site organiza as informações para facilitar o contato.</p>
+        </div>
+        <div className="guide-list">
+          <a href="https://colombofestas.site1.digital/" target="_blank" rel="noopener noreferrer">
+            <span className="eyebrow">Eventos · Colombo, PR</span>
+            <h3>Colombo Festas e Eventos</h3>
+            <p>Site com galeria do salão, informações sobre locação e formulário para consultar a disponibilidade pelo WhatsApp.</p>
+            <span className="text-link">Visitar o site da Colombo Festas <Arrow /></span>
+          </a>
+          <a href="https://consorciocuritiba.site1.digital/" target="_blank" rel="noopener noreferrer">
+            <span className="eyebrow">Consórcios · Curitiba, PR</span>
+            <h3>Consórcio Curitiba</h3>
+            <p>Site de Paulo César Vechieti com guias de consórcio, galeria de materiais e consulta pelo WhatsApp para imóveis e veículos.</p>
+            <span className="text-link">Visitar o site Consórcio Curitiba <Arrow /></span>
+          </a>
+        </div>
+      </section>
       <section className="section wrap" id="servicos">
         <div className="section-heading">
           <p className="eyebrow">01 / Soluções</p>
