@@ -398,6 +398,12 @@ function Home() {
             <p>Site de Paulo César Vechieti com guias de consórcio, galeria de materiais e consulta pelo WhatsApp para imóveis e veículos.</p>
             <span className="text-link">Visitar o site Consórcio Curitiba <Arrow /></span>
           </a>
+          <a id="carplus-autos-lp" href="https://lp.carplusautos.com.br/" target="_blank" rel="noopener noreferrer">
+            <span className="eyebrow">Automotivo · Curitiba, PR</span>
+            <h3>Carplus Autos | Venda seu carro</h3>
+            <p>Landing page para quem quer vender um carro em Curitiba, com explicação das etapas, formulário para solicitar avaliação e contato pelo WhatsApp.</p>
+            <span className="text-link">Visitar a landing page Carplus Autos <Arrow /></span>
+          </a>
         </div>
       </section>
       <section className="section wrap" id="servicos">
