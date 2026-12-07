@@ -103,6 +103,11 @@ export default function CwbPartner({ pageKey }: { pageKey: string }) {
     <section className="wrap section" aria-labelledby="cwb-orcamento">
       <h2 id="cwb-orcamento">Como pedir orçamento à CWB</h2>
       <ol><li>Envie o CEP, as medidas e fotos do veículo, fachada ou vitrine.</li><li>Informe a quantidade, prazo desejado e se já tem o arquivo ou a marca.</li><li>Confirme materiais, retirada, entrega ou aplicação diretamente com a equipe.</li></ol>
+      {!c && <aside className="note" aria-labelledby="cwb-prova-impressos">
+        <h3 id="cwb-prova-impressos">Vai pedir cartões ou panfletos frente e verso?</h3>
+        <p>Envie um PDF com as páginas na ordem certa, diga se a peça será lida na vertical ou na horizontal e confirme o tamanho final depois do corte. Se houver dobra, marque qual face deve ficar do lado de fora.</p>
+        <p>Antes de aprovar, confira na prova o telefone, a ordem das faces e se o QR code abre o endereço correto. Consulte a CWB sobre sangria e margem de segurança em vez de presumir uma medida padrão.</p>
+      </aside>}
       <p>WhatsApp {cwbDisplay} · contato@cwbcomunicacaovisual.com.br</p>
       <p><a href={cwbWhatsapp(pageKey)}>Falar com a CWB →</a> · <a href={cwbOfficial + "/quem-somos.html"}>Conhecer a empresa no site oficial →</a></p>
     </section>
