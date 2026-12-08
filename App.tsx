@@ -371,14 +371,6 @@ function Home() {
           <span>Contato pelo WhatsApp</span>
         </div>
       </div>
-      <section className="section wrap" id="familia-flix" aria-labelledby="familia-flix-title">
-        <div className="section-heading">
-          <p className="eyebrow">Portfólio da Suprema · Projeto em destaque</p>
-          <h2 id="familia-flix-title">Família Flix</h2>
-          <p>Site de vendas com identidade própria, comparação de planos e atendimento pelo WhatsApp, criado pela Suprema Mídia.</p>
-          <a className="text-link" href="https://familiaflix.shop/" target="_blank" rel="noopener noreferrer">Conhecer o projeto Família Flix <Arrow /></a>
-        </div>
-      </section>
       <section className="section wrap" id="portfolio" aria-labelledby="portfolio-title">
         <div className="section-heading">
           <p className="eyebrow">Portfólio da Suprema · Sites publicados</p>
@@ -386,6 +378,12 @@ function Home() {
           <p>Do espaço de eventos à consultoria de consórcios, cada site organiza as informações para facilitar o contato.</p>
         </div>
         <div className="guide-list">
+          <a id="jaj-decoracoes" href="https://jajdecoracoes.com.br/" target="_blank" rel="noopener noreferrer">
+            <span className="eyebrow">Projeto em destaque · Curitiba, PR</span>
+            <h3>J A J Decorações</h3>
+            <p>Site de drywall, gesso e acabamentos em Curitiba, com galeria de referências, guias de serviços e orçamento pelo WhatsApp.</p>
+            <span className="text-link">Visitar o site da J A J Decorações <Arrow /></span>
+          </a>
           <a href="https://colombofestas.site1.digital/" target="_blank" rel="noopener noreferrer">
             <span className="eyebrow">Eventos · Colombo, PR</span>
             <h3>Colombo Festas e Eventos</h3>
@@ -404,6 +402,14 @@ function Home() {
             <p>Landing page para quem quer vender um carro em Curitiba, com explicação das etapas, formulário para solicitar avaliação e contato pelo WhatsApp.</p>
             <span className="text-link">Visitar a landing page Carplus Autos <Arrow /></span>
           </a>
+        </div>
+      </section>
+      <section className="section wrap" id="familia-flix" aria-labelledby="familia-flix-title">
+        <div className="section-heading">
+          <p className="eyebrow">Portfólio da Suprema · Projeto em destaque</p>
+          <h2 id="familia-flix-title">Família Flix</h2>
+          <p>Site de vendas com identidade própria, comparação de planos e atendimento pelo WhatsApp, criado pela Suprema Mídia.</p>
+          <a className="text-link" href="https://familiaflix.shop/" target="_blank" rel="noopener noreferrer">Conhecer o projeto Família Flix <Arrow /></a>
         </div>
       </section>
       <section className="section wrap" id="servicos">
