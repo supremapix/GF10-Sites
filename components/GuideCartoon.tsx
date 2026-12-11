@@ -77,6 +77,42 @@ const stories: Record<
       ],
     ],
   },
+  "agencia-digital-em-curitiba": {
+    asset: "agencia-digital-curitiba",
+    alt: "Mesa de trabalho com notebook e celular mostrando um site profissional e caderno de planejamento. GF10, agência digital em Curitiba, WhatsApp (41) 99272-1004, Curitiba – PR, atendimento remoto.",
+    steps: [
+      [
+        "Site profissional",
+        "Criação por R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+      ],
+      [
+        "Divulgação contínua",
+        "A partir de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e conteúdo atualizados.",
+      ],
+      [
+        "Conversa com contexto",
+        "Cada página leva ao WhatsApp dizendo qual serviço a pessoa procura e onde ela precisa de atendimento.",
+      ],
+    ],
+  },
+  "criacao-de-sites-em-sao-jose-dos-pinhais": {
+    asset: "criacao-de-sites-sao-jose-dos-pinhais",
+    alt: "Pequeno comércio de bairro com celular sobre o balcão mostrando o site da empresa. GF10, criação de sites, WhatsApp (41) 99272-1004, Curitiba – PR, atendimento remoto.",
+    steps: [
+      [
+        "Sua cidade, sua página",
+        "Conteúdo por serviço e por localidade real de atendimento em São José dos Pinhais e na Região Metropolitana.",
+      ],
+      [
+        "Investimento claro",
+        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+      ],
+      [
+        "Pedido pelo WhatsApp",
+        "O visitante confirma a cobertura e inicia a conversa já com o serviço e a cidade no texto da mensagem.",
+      ],
+    ],
+  },
 };
 
 export default function GuideCartoon({ slug }: { slug: string }) {
@@ -85,8 +121,8 @@ export default function GuideCartoon({ slug }: { slug: string }) {
   return (
     <figure className="guide-cartoon">
       <figcaption>
-        <p className="eyebrow">Em quadrinhos</p>
-        <h2>O caminho em 3 cenas</h2>
+        <p className="eyebrow">Resumo visual</p>
+        <h2>O caminho em 3 passos</h2>
       </figcaption>
       <img
         src={`/images/gf10-guias/${story.asset}.svg`}

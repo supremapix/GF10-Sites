@@ -257,6 +257,18 @@ function Footer({ page }: { page: Page }) {
         <div className="wrap fineprint">
           © {new Date().getFullYear()} GF10 / Suprema Sites Express. Projetos
           sujeitos a avaliação de escopo.
+          <div style={{ marginTop: "18px" }}>
+            <a href="https://www.supremasite.com.br/">
+              <img
+                src="https://img.supremamidia.com/suprema-img.png"
+                alt="Desenvolvido com amor por Suprema Sites Express"
+                width="220"
+                height="64"
+                loading="lazy"
+                style={{ maxWidth: "220px", height: "auto" }}
+              />
+            </a>
+          </div>
         </div>
       </footer>
     </>

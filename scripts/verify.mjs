@@ -148,10 +148,10 @@ for (const [path, html] of documents) {
     assert($(img).attr("height"));
     const src = $(img).attr("src");
     if (src.startsWith("/")) await stat("dist" + src);
-    else assert(isCwb && [
+    else assert(src === "https://img.supremamidia.com/suprema-img.png" || (isCwb && [
       "https://www.cwbcomunicacaovisual.com.br/assets/images/frota-entregas-plotagem.jpg",
       "https://cwbgrafica.servicosnobairro.com.br/images/servicos/impressos.jpg",
-    ].includes(src), path + ": unexpected external image");
+    ].includes(src)), path + ": unexpected external image");
   }
 }
 const cwb = routes.filter(r => r.kind === "cwb");
