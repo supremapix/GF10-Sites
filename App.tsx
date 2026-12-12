@@ -390,6 +390,18 @@ function Home() {
           <p>Do espaço de eventos à consultoria de consórcios, cada site organiza as informações para facilitar o contato.</p>
         </div>
         <div className="guide-list">
+          <a id="euroinox" href="https://euroinox.digital/" target="_blank" rel="noopener noreferrer">
+            <span className="eyebrow">Projeto em destaque · Inox em Curitiba, PR</span>
+            <h3>Euroinox | Cozinhas Industriais</h3>
+            <p>Site com catálogo de mesas, coifas, tanques e prateleiras em aço inox sob medida. A página facilita a consulta de produtos e o pedido de orçamento pelo WhatsApp.</p>
+            <span className="text-link">Visitar o site da Euroinox <Arrow /></span>
+          </a>
+          <a id="academia-impacto" href="https://academiaimpacto.shop/" target="_blank" rel="noopener noreferrer">
+            <span className="eyebrow">Projeto em destaque · Sítio Cercado, Curitiba, PR</span>
+            <h3>Academia Impacto</h3>
+            <p>Site da academia no Sítio Cercado, com páginas de musculação, artes marciais e dança, localização da unidade e contato para aula experimental.</p>
+            <span className="text-link">Visitar o site da Academia Impacto <Arrow /></span>
+          </a>
           <a id="jaj-decoracoes" href="https://jajdecoracoes.com.br/" target="_blank" rel="noopener noreferrer">
             <span className="eyebrow">Projeto em destaque · Curitiba, PR</span>
             <h3>J A J Decorações</h3>
