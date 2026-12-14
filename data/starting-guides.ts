@@ -189,6 +189,79 @@ export const startingGuides: Editorial[] = [
       "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
   },
 
+  {
+    slug: "site-para-clinicas-em-curitiba",
+    title: "Site para clínicas em Curitiba: especialidades, equipe e agendamento",
+    description:
+      "Site para clínicas em Curitiba por R$ 1.680, com 60 meses de hospedagem, páginas por especialidade e divulgação a partir de R$ 220/mês.",
+    intro:
+      "Quem procura uma clínica em Curitiba quer confirmar especialidade, profissional responsável, bairro de atendimento, convênios aceitos e como agendar, antes de mandar mensagem. A GF10 cria sites para clínicas, consultórios e profissionais de saúde com essas respostas organizadas por especialidade e por localidade, contato pelo WhatsApp com contexto e conteúdo escrito com responsabilidade: identificação clara dos profissionais e dos registros, sem promessa de resultado e sem sensacionalismo.",
+    related: "sites-e-landing-pages",
+    sections: [
+      {
+        title: "O que um site de clínica precisa responder",
+        text: "Na primeira tela, o paciente confirma o nome da clínica, as especialidades, a cidade e o caminho para agendar. Depois vêm as páginas de cada especialidade ou tratamento, explicando para quem é, como funciona a primeira consulta e o que levar; a página da equipe, com nome, formação e registro profissional de cada um; endereço, horários e convênios, quando a clínica trabalha com eles; e perguntas frequentes reais da recepção. Se a clínica atende no Batel, no Centro, no Água Verde, no Portão ou no Pinheirinho, o bairro aparece como endereço real de atendimento, nunca como filial inventada.",
+      },
+      {
+        title: "Quanto custa: valor publicado e escopo claro",
+        text: "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua, com novas páginas por especialidade e por bairro e artigos que respondem às dúvidas dos pacientes, parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Sistemas de agendamento online, área do paciente e integrações com prontuário são avaliados por escopo, porque mudam o tamanho do projeto. No mercado, propostas para clínicas variam muito conforme páginas, conteúdo e integrações; compare sempre a entrega item a item, quem produz os textos, quem fica com domínio e acessos e o que é cobrado todo mês.",
+      },
+      {
+        title: "Especialidade e bairro: como o paciente pesquisa",
+        text: "Ninguém pesquisa só o nome da clínica: a busca é pela especialidade mais a cidade ou o bairro, como clínica de fisioterapia no Água Verde ou dentista no Portão. Por isso o site organiza páginas próprias para cada especialidade atendida e descreve a área real de atendimento, para o Google e as IAs entenderem o que a clínica faz e onde ela está. A divulgação mensal mantém esse conteúdo vivo, com artigos educativos que respondem dúvidas comuns sem prometer cura, prazo de tratamento ou resultado, respeitando as normas de publicidade da área da saúde.",
+      },
+      {
+        title: "Do Instagram da clínica para o agendamento",
+        text: "O Instagram apresenta a clínica e aproxima, mas quem organiza especialidades, equipe, convênios e endereço é o site. O link vai para a bio, para o Perfil da Empresa no Google e para a assinatura do WhatsApp, e cada página de especialidade leva à conversa já dizendo qual atendimento a pessoa procura. A recepção recebe menos pergunta repetida e mais pedido de agendamento com contexto, e a clínica ganha um endereço próprio que continua trabalhando mesmo quando ninguém postou na semana.",
+      },
+      {
+        title: "Outras pessoas pesquisaram",
+        text: "Quem procura site para clínica em Curitiba também pesquisa: quanto custa um site para consultório, site para dentista em Curitiba, site para clínica de estética, como aparecer no Google Maps, divulgação para clínicas e site médico dentro das normas do conselho. Cada busca pede uma resposta direta e responsável. É assim que estruturamos o conteúdo: uma intenção por página, informação verificável, identificação dos responsáveis e caminho curto até o WhatsApp da clínica.",
+      },
+      {
+        title: "Perguntas frequentes sobre site para clínicas",
+        text: "Vocês escrevem os textos da clínica? Organizamos o conteúdo com você a partir dos serviços, da equipe e das dúvidas reais dos pacientes, com revisão da clínica antes de publicar. O site agenda consultas sozinho? O padrão é o pedido pelo WhatsApp com contexto; agendamento online com agenda e confirmação automática é avaliado por escopo. Vocês garantem pacientes pelo Google? Não, nenhuma agência séria garante; entregamos estrutura, conteúdo e divulgação contínua para disputar as buscas. Como começo? Pelo WhatsApp (41) 99272-1004, contando as especialidades e o bairro da clínica.",
+      },
+    ],
+    question: "Quanto custa um site para clínica em Curitiba?",
+    answer:
+      "Na GF10, o site profissional para clínicas custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua por especialidades e bairros parte de R$ 220/mês, com mínimo de 11 localidades. Agendamento online e integrações são orçados por escopo.",
+  },
+  {
+    slug: "criacao-de-sites-em-colombo",
+    title: "Criação de sites em Colombo e na Região Metropolitana de Curitiba",
+    description:
+      "Criação de sites em Colombo: site profissional por R$ 1.680 com 60 meses de hospedagem e divulgação a partir de R$ 220/mês em 11 localidades.",
+    intro:
+      "Colombo é uma das cidades que mais crescem na Região Metropolitana de Curitiba, com comércio, serviços e indústria atendendo também Curitiba, Pinhais, Quatro Barras e Campina Grande do Sul. A GF10 cria sites profissionais para empresas de Colombo com atendimento remoto, conteúdo por serviço e por área real de atendimento e contato direto pelo WhatsApp, para quem pesquisa pelo seu serviço na cidade encontrar uma página clara, com preço quando ele existe e caminho curto para pedir orçamento.",
+    related: "sites-e-landing-pages",
+    sections: [
+      {
+        title: "Site para quem vende e atende em Colombo",
+        text: "Quem procura um serviço em Colombo quer saber se você atende no bairro dele, o que está incluído e como falar com você. O site organiza isso por serviço e por cobertura real: Centro, Guaraituba, Maracanã, Alto Maracanã, São Gabriel, Atuba, Rio Verde e demais bairros onde sua empresa realmente trabalha, sem inventar unidade onde não existe. Se o atendimento é na loja, por visita, entrega ou retirada, as condições aparecem na página; se também atende Curitiba e as cidades vizinhas, essa cobertura é explicada com conteúdo próprio para cada cidade.",
+      },
+      {
+        title: "Investimento publicado para empresas de Colombo",
+        text: "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. Para continuar aparecendo nas buscas da cidade e da região, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas localidades onde sua empresa atende. Lojas virtuais, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor. Compare propostas pelo que será entregue: páginas, textos, fotos, quem controla domínio e acessos e o que volta a ser cobrado todo mês.",
+      },
+      {
+        title: "Colombo, Curitiba e RMC: uma cobertura, várias buscas",
+        text: "Muita empresa de Colombo atende a capital e a região ao mesmo tempo, e o cliente pesquisa pela cidade onde ele está. O site pode ter páginas próprias para Colombo, Curitiba, Pinhais, São José dos Pinhais, Quatro Barras, Campina Grande do Sul e Almirante Tamandaré, sempre com conteúdo útil e diferente para cada contexto, nunca a mesma página trocando só o nome da cidade. É esse conteúdo contínuo que ajuda o Google e as IAs a entenderem onde você atende e pelo que sua empresa deve ser lembrada.",
+      },
+      {
+        title: "Do WhatsApp e das redes sociais para o site próprio",
+        text: "Se hoje os pedidos chegam por indicação, Instagram e WhatsApp, o site entra para organizar o que essas conversas repetem: serviços, exemplos, área atendida, horários e dúvidas frequentes. O link do site vai para o perfil social, para o Perfil da Empresa no Google e para a assinatura das mensagens, e cada página leva ao WhatsApp já dizendo qual serviço despertou interesse e em qual cidade. Você não abandona o que funciona; ganha um endereço próprio que o Google e as IAs conseguem ler, citar e recomendar.",
+      },
+      {
+        title: "Perguntas frequentes de empresas de Colombo",
+        text: "Vocês têm escritório em Colombo? O projeto é conduzido remotamente, com briefing, materiais e aprovações pelo WhatsApp, o que funciona igual para Colombo e para qualquer cidade da região, sem confundir cobertura com presença física. Preciso de uma página para cada bairro? Só onde há atendimento real e conteúdo próprio; começamos pelas localidades prioritárias. O site aparece no Google? Trabalhamos estrutura, conteúdo e divulgação contínua para disputar as buscas, sem prometer posição. Como começo? Pelo WhatsApp (41) 99272-1004, contando seu serviço e as cidades que atende.",
+      },
+    ],
+    question: "Quanto custa criar um site em Colombo?",
+    answer:
+      "Na GF10, o site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
+  },
+
 ];
 
 export const startRelatedLinks = [

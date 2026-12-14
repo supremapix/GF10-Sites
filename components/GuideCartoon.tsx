@@ -113,6 +113,42 @@ const stories: Record<
       ],
     ],
   },
+  "site-para-clinicas-em-curitiba": {
+    asset: "site-para-clinicas-curitiba",
+    alt: "Recepção de clínica com paciente consultando o site da clínica pelo celular. GF10, criação de sites, WhatsApp (41) 99272-1004, Curitiba – PR, atendimento remoto.",
+    steps: [
+      [
+        "Especialidade e equipe",
+        "Páginas por especialidade, profissionais identificados com registro e caminho claro para agendar.",
+      ],
+      [
+        "Investimento claro",
+        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+      ],
+      [
+        "Agendamento com contexto",
+        "Cada página leva ao WhatsApp da clínica dizendo qual atendimento a pessoa procura.",
+      ],
+    ],
+  },
+  "criacao-de-sites-em-colombo": {
+    asset: "criacao-de-sites-colombo",
+    alt: "Dono de pequeno comércio em Colombo mostrando o site da empresa no celular. GF10, criação de sites, WhatsApp (41) 99272-1004, Curitiba – PR, atendimento remoto.",
+    steps: [
+      [
+        "Sua cidade, sua página",
+        "Conteúdo por serviço e por área real de atendimento em Colombo e na Região Metropolitana.",
+      ],
+      [
+        "Investimento claro",
+        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+      ],
+      [
+        "Pedido pelo WhatsApp",
+        "O visitante confirma a cobertura e inicia a conversa já com o serviço e a cidade na mensagem.",
+      ],
+    ],
+  },
 };
 
 export default function GuideCartoon({ slug }: { slug: string }) {
