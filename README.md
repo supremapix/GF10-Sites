@@ -12,7 +12,7 @@ Node 22.12+; `npm ci`, `npm run assets` (quando mudar imagens, símbolo ou telef
 - `data/coverage.ts`: 27 capitais agrupadas em 5 guias, 75 bairros únicos de Curitiba em 10 regionais. Campo Comprido aparece em duas regionais.
 - `scripts/build.mjs`: HTML completo, metadados exclusivos, JSON-LD factual, sitemap, robots e llms.txt.
 - `scripts/assets.mjs`: WebP/AVIF responsivos, OG e favicons usando o SVG original, sem envio a terceiros.
-- `vercel.json`: build/output explícitos, clean URLs, 78 redirects pertinentes; não há rewrite universal.
+- `vercel.json`: build/output explícitos, clean URLs, 80 redirects pertinentes; não há rewrite universal.
 
 ## Verificação
 
