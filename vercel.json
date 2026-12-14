@@ -5,6 +5,16 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/site-para-clinicas-em-curitiba",
+      "destination": "/guias/site-para-clinicas-em-curitiba",
+      "permanent": true
+    },
+    {
+      "source": "/criacao-de-sites-em-colombo",
+      "destination": "/guias/criacao-de-sites-em-colombo",
+      "permanent": true
+    },
+    {
       "source": "/cidade/Curitiba",
       "destination": "/criacao-de-sites-curitiba",
       "permanent": true
