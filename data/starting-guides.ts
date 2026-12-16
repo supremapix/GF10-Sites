@@ -262,6 +262,83 @@ export const startingGuides: Editorial[] = [
       "Na GF10, o site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
   },
 
+  {
+    slug: "site-para-advogados-em-curitiba",
+    title: "Site para advogados em Curitiba: áreas de atuação, equipe e as regras da OAB",
+    description:
+      "Site para advogados em Curitiba por R$ 1.680, com 60 meses de hospedagem, páginas por área de atuação dentro do Provimento 205/2021 e divulgação a partir de R$ 220/mês.",
+    intro:
+      "Quem procura um advogado em Curitiba quer confirmar a área de atuação, quem são os profissionais, onde o escritório atende e como fazer o primeiro contato — e a publicidade da advocacia tem regras próprias. A GF10 cria sites para advogados e escritórios com conteúdo informativo dentro do Provimento 205/2021 da OAB: páginas por área de atuação, equipe identificada com nome e número de inscrição, artigos que respondem às dúvidas dos clientes e contato direto, sem promessa de resultado, sem citar honorários e sem linguagem de venda proibida.",
+    related: "sites-e-landing-pages",
+    sections: [
+      {
+        title: "O que um site de advocacia precisa responder",
+        text: "Na primeira tela, o visitante confirma o nome do escritório ou do advogado, as áreas de atuação, a cidade e o caminho para o contato. Depois vêm as páginas de cada área — trabalhista, família, civil, previdenciário, empresarial ou a área real do escritório — explicando o que aquela área cobre, para quem é e quais documentos costumam ser pedidos na primeira conversa; a página da equipe, com nome, formação e número de inscrição na OAB de cada profissional; endereço, horários e formas de atendimento, presencial ou online; e artigos informativos sobre as dúvidas que chegam ao escritório. Se o atendimento acontece no Centro, no Batel, no Água Verde ou em outro bairro de Curitiba, o bairro aparece como local real de atendimento, nunca como filial inventada.",
+      },
+      {
+        title: "Publicidade na advocacia: o que o Provimento 205/2021 permite e veda",
+        text: "O Provimento 205/2021 do Conselho Federal da OAB permite o site, o blog e o conteúdo informativo, e veda citar honorários, gratuidade ou descontos, prometer resultado, anunciar especialidade sem o título correspondente e usar expressões de autoengrandecimento ou comparação, como 'o melhor escritório da cidade'. Por isso os textos do site são escritos em linguagem informativa, revisados pelo escritório antes de publicar, e cada página passa por essa conferência: identificação clara dos profissionais e das inscrições, conteúdo que informa sem induzir contratação por promessa, e nenhum valor de honorário em página alguma do escritório.",
+      },
+      {
+        title: "Quanto custa o site do escritório: valor publicado e escopo claro",
+        text: "O site profissional da GF10 custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão — este é o preço do serviço de criação, publicado aqui porque quem vende o site é a GF10, não o escritório. A divulgação contínua, com artigos informativos por área de atuação e páginas pelas localidades de atendimento, parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Áreas restritas, sistemas de acompanhamento processual e integrações são avaliados por escopo. No mercado, propostas para advocacia variam conforme páginas, conteúdo e velocidade de entrega; compare sempre a entrega item a item, quem escreve os textos dentro das normas da OAB, quem fica com domínio e acessos e o que é cobrado todo mês.",
+      },
+      {
+        title: "Área de atuação e bairro: como o cliente pesquisa",
+        text: "A busca raramente é pelo nome do escritório: é pela área mais a cidade ou o bairro, como advogado trabalhista no Centro ou advogado de família no Água Verde. Por isso o site organiza uma página própria para cada área atendida, com as dúvidas reais daquela área respondidas de forma informativa, e descreve a área real de atendimento para o Google e as IAs entenderem o que o escritório faz e onde ele está. A divulgação mensal mantém os artigos vivos, respondendo às perguntas frequentes de cada área sem prometer desfecho de caso, respeitando o caráter informativo que a OAB exige.",
+      },
+      {
+        title: "Da indicação e do Instagram para a consulta com contexto",
+        text: "Grande parte dos clientes chega por indicação e confere o escritório no Google antes de chamar. O site é onde essa conferência acontece: áreas, equipe identificada, conteúdo que demonstra domínio do tema e contato em um toque no celular. O link vai para o Perfil da Empresa no Google, para a bio do Instagram e para a assinatura do WhatsApp, e cada página de área leva à conversa já dizendo qual assunto a pessoa procura. O escritório recebe menos pergunta genérica e mais pedido de consulta com contexto, sem depender de postar todos os dias.",
+      },
+      {
+        title: "Outras pessoas pesquisaram",
+        text: "Quem procura site para advogado em Curitiba também pesquisa: quanto custa um site para escritório de advocacia, site para advogado autônomo, o que a OAB permite no site do escritório, site jurídico com blog, como aparecer no Google Maps sendo advogado e divulgação para escritórios dentro do Provimento 205/2021. Cada busca pede uma resposta direta e dentro das regras. É assim que estruturamos o conteúdo: uma intenção por página, informação verificável, profissionais identificados e caminho curto até o contato do escritório.",
+      },
+      {
+        title: "Perguntas frequentes sobre site para advogados",
+        text: "Vocês escrevem os textos do escritório? Organizamos o conteúdo com você a partir das áreas de atuação e das dúvidas reais dos clientes, sempre em linguagem informativa e com revisão do escritório antes de publicar. O site pode mostrar preços de honorários? Não: o Provimento 205/2021 veda citar honorários e promessas na publicidade da advocacia, e o site segue essa regra em todas as páginas. Vocês garantem clientes pelo Google? Não, e nenhuma agência séria pode prometer isso na advocacia; entregamos estrutura, conteúdo informativo e divulgação contínua para disputar as buscas. Como começo? Pelo WhatsApp (41) 99272-1004, contando suas áreas de atuação e onde atende.",
+      },
+    ],
+    question: "Quanto custa um site para advogado ou escritório em Curitiba?",
+    answer:
+      "Na GF10, o site profissional para advogados custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua com artigos informativos por área de atuação parte de R$ 220/mês, com mínimo de 11 localidades. O site do escritório segue o Provimento 205/2021 da OAB: sem honorários, sem promessa de resultado e com a equipe identificada pela inscrição na OAB.",
+  },
+  {
+    slug: "criacao-de-sites-em-pinhais",
+    title: "Criação de sites em Pinhais e na Região Metropolitana de Curitiba",
+    description:
+      "Criação de sites em Pinhais: site profissional por R$ 1.680 com 60 meses de hospedagem e divulgação a partir de R$ 220/mês em 11 localidades.",
+    intro:
+      "Pinhais é uma das cidades mais dinâmicas da Região Metropolitana de Curitiba, com comércio forte, polos industriais e serviços que atendem também Curitiba, Colombo, São José dos Pinhais, Quatro Barras e Piraquara. A GF10 cria sites profissionais para empresas de Pinhais com atendimento remoto, conteúdo por serviço e por área real de atendimento e contato direto pelo WhatsApp, para quem pesquisa pelo seu serviço na cidade encontrar uma página clara, com preço quando ele existe e caminho curto para pedir orçamento.",
+    related: "sites-e-landing-pages",
+    sections: [
+      {
+        title: "Site para quem vende e atende em Pinhais",
+        text: "Quem procura um serviço em Pinhais quer saber se você atende no bairro dele, o que está incluído e como falar com você. O site organiza isso por serviço e por cobertura real: Centro, Emiliano Perneta, Maria Antonieta, Pineville, Weissópolis, Estância Pinhais, Vargem Grande, Alto Tarumã, Jardim Amélia e demais bairros onde sua empresa realmente trabalha, sem inventar unidade onde não existe. Se o atendimento é na loja, por visita, entrega ou retirada, as condições aparecem na página; se também atende Curitiba e as cidades vizinhas, essa cobertura é explicada com conteúdo próprio para cada cidade.",
+      },
+      {
+        title: "Investimento publicado para empresas de Pinhais",
+        text: "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. Para continuar aparecendo nas buscas da cidade e da região, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas localidades onde sua empresa atende. Lojas virtuais, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor. Em Pinhais, as agências locais encontradas nas buscas trabalham principalmente com tráfego pago e redes sociais, sem preço de site publicado; compare propostas pelo que será entregue: páginas, textos, fotos, quem controla domínio e acessos e o que volta a ser cobrado todo mês.",
+      },
+      {
+        title: "Pinhais, Curitiba e RMC: uma cobertura, várias buscas",
+        text: "Muita empresa de Pinhais atende a capital e a região ao mesmo tempo, e o cliente pesquisa pela cidade onde ele está. O site pode ter páginas próprias para Pinhais, Curitiba, Colombo, São José dos Pinhais, Quatro Barras e Piraquara, sempre com conteúdo útil e diferente para cada contexto, nunca a mesma página trocando só o nome da cidade. É esse conteúdo contínuo que ajuda o Google e as IAs a entenderem onde você atende e pelo que sua empresa deve ser lembrada.",
+      },
+      {
+        title: "Do WhatsApp e das redes sociais para o site próprio",
+        text: "Se hoje os pedidos chegam por indicação, Instagram e WhatsApp, o site entra para organizar o que essas conversas repetem: serviços, exemplos, área atendida, horários e dúvidas frequentes. O link do site vai para o perfil social, para o Perfil da Empresa no Google e para a assinatura das mensagens, e cada página leva ao WhatsApp já dizendo qual serviço despertou interesse e em qual cidade. Você não abandona o que funciona; ganha um endereço próprio que o Google e as IAs conseguem ler, citar e recomendar.",
+      },
+      {
+        title: "Perguntas frequentes de empresas de Pinhais",
+        text: "Vocês têm escritório em Pinhais? O projeto é conduzido remotamente, com briefing, materiais e aprovações pelo WhatsApp, o que funciona igual para Pinhais e para qualquer cidade da região, sem confundir cobertura com presença física. Preciso de uma página para cada bairro? Só onde há atendimento real e conteúdo próprio; começamos pelas localidades prioritárias. O site aparece no Google? Trabalhamos estrutura, conteúdo e divulgação contínua para disputar as buscas, sem prometer posição. Como começo? Pelo WhatsApp (41) 99272-1004, contando seu serviço e as cidades que atende.",
+      },
+    ],
+    question: "Quanto custa criar um site em Pinhais?",
+    answer:
+      "Na GF10, o site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
+  },
+
 ];
 
 export const startRelatedLinks = [

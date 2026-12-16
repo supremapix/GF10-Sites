@@ -149,6 +149,42 @@ const stories: Record<
       ],
     ],
   },
+  "site-para-advogados-em-curitiba": {
+    asset: "site-para-advogados-curitiba",
+    alt: "Advogado em escritório em Curitiba consultando o site do escritório no notebook. GF10, criação de sites, WhatsApp (41) 99272-1004, Curitiba – PR, atendimento remoto.",
+    steps: [
+      [
+        "Áreas e equipe identificada",
+        "Páginas por área de atuação e profissionais com nome e inscrição na OAB, dentro do Provimento 205/2021.",
+      ],
+      [
+        "Investimento claro",
+        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+      ],
+      [
+        "Consulta com contexto",
+        "Cada página de área leva ao contato do escritório já dizendo qual assunto a pessoa procura.",
+      ],
+    ],
+  },
+  "criacao-de-sites-em-pinhais": {
+    asset: "criacao-de-sites-pinhais",
+    alt: "Dono de comércio em Pinhais mostrando o site da empresa no celular em frente à loja. GF10, criação de sites, WhatsApp (41) 99272-1004, Curitiba – PR, atendimento remoto.",
+    steps: [
+      [
+        "Sua cidade, sua página",
+        "Conteúdo por serviço e por área real de atendimento em Pinhais e na Região Metropolitana.",
+      ],
+      [
+        "Investimento claro",
+        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+      ],
+      [
+        "Pedido pelo WhatsApp",
+        "O visitante confirma a cobertura e inicia a conversa já com o serviço e a cidade na mensagem.",
+      ],
+    ],
+  },
 };
 
 export default function GuideCartoon({ slug }: { slug: string }) {
