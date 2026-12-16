@@ -390,6 +390,12 @@ function Home() {
           <p>Do espaço de eventos à consultoria de consórcios, cada site organiza as informações para facilitar o contato.</p>
         </div>
         <div className="guide-list">
+          <a id="tony-alves-fibra-colombo" href="https://tony.site1.digital/" target="_blank" rel="noopener noreferrer">
+            <span className="eyebrow">Projeto em destaque · Telecomunicações · Colombo, PR</span>
+            <h3>Tony Alves | Internet fibra em Colombo</h3>
+            <p>Página comercial de Tony Alves para apresentar as opções de internet residencial da Ateky em São Gabriel e Colombo. O visitante pode conhecer os planos e consultar a cobertura do seu endereço pelo WhatsApp.</p>
+            <span className="text-link">Visitar o site do Tony Alves <Arrow /></span>
+          </a>
           <a id="euroinox" href="https://euroinox.digital/" target="_blank" rel="noopener noreferrer">
             <span className="eyebrow">Projeto em destaque · Inox em Curitiba, PR</span>
             <h3>Euroinox | Cozinhas Industriais</h3>
