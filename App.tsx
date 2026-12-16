@@ -390,6 +390,12 @@ function Home() {
           <p>Do espaço de eventos à consultoria de consórcios, cada site organiza as informações para facilitar o contato.</p>
         </div>
         <div className="guide-list">
+          <a id="ps-pedrotti-pintura-curitiba" href="https://psp.site1.digital/" target="_blank" rel="noopener noreferrer">
+            <span className="eyebrow">Projeto em destaque · Pintura profissional · Curitiba, PR</span>
+            <h3>PS Pedrotti | Pintura Profissional em Curitiba</h3>
+            <p>Site criado pela Suprema Sites Express para apresentar serviços de pintura residencial, comercial e predial, mostrar fotos dos trabalhos e facilitar o pedido de orçamento pelo WhatsApp.</p>
+            <span className="text-link">Visitar o site da PS Pedrotti <Arrow /></span>
+          </a>
           <a id="tony-alves-fibra-colombo" href="https://tony.site1.digital/" target="_blank" rel="noopener noreferrer">
             <span className="eyebrow">Projeto em destaque · Telecomunicações · Colombo, PR</span>
             <h3>Tony Alves | Internet fibra em Colombo</h3>
