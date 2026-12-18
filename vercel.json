@@ -423,6 +423,36 @@
       "source": "/bairro/Alto%20da%20XV",
       "destination": "/criacao-de-sites-curitiba#regional-matriz",
       "permanent": true
+    },
+    {
+      "source": "/cidade/Arauc%C3%A1ria",
+      "destination": "/guias/criacao-de-sites-em-araucaria",
+      "permanent": true
+    },
+    {
+      "source": "/cidade/Colombo",
+      "destination": "/guias/criacao-de-sites-em-colombo",
+      "permanent": true
+    },
+    {
+      "source": "/cidade/Pinhais",
+      "destination": "/guias/criacao-de-sites-em-pinhais",
+      "permanent": true
+    },
+    {
+      "source": "/cidade/S%C3%A3o%20Jos%C3%A9%20dos%20Pinhais",
+      "destination": "/guias/criacao-de-sites-em-sao-jose-dos-pinhais",
+      "permanent": true
+    },
+    {
+      "source": "/cidade/:name",
+      "destination": "/criacao-de-sites-curitiba",
+      "permanent": true
+    },
+    {
+      "source": "/bairro/:name",
+      "destination": "/criacao-de-sites-curitiba",
+      "permanent": true
     }
   ],
   "headers": [

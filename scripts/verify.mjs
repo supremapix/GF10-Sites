@@ -4,7 +4,7 @@ import { load } from "cheerio";
 import sharp from "sharp";
 const routes = JSON.parse(await readFile("dist/routes.json", "utf8"));
 const config = JSON.parse(await readFile("vercel.json", "utf8"));
-assert.equal(config.redirects.length, 84);
+assert.equal(config.redirects.length, 90);
 for (const r of config.redirects)
   assert.equal(
     r.source,
