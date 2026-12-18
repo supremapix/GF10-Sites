@@ -390,6 +390,12 @@ function Home() {
           <p>Do espaço de eventos à consultoria de consórcios, cada site organiza as informações para facilitar o contato.</p>
         </div>
         <div className="guide-list">
+          <a id="bruno-pinturas" href="https://bpinturas.site1.digital/" target="_blank" rel="noopener noreferrer">
+            <span className="eyebrow">Projeto em destaque · Pintura profissional</span>
+            <h3>Bruno Pinturas | Pintura de alto padrão</h3>
+            <p>Site da Bruno Pinturas com páginas de pintura residencial, comercial e predial, galeria ilustrativa e orçamento pelo WhatsApp.</p>
+            <span className="text-link">Visitar o site da Bruno Pinturas <Arrow /></span>
+          </a>
           <a id="ps-pedrotti-pintura-curitiba" href="https://psp.site1.digital/" target="_blank" rel="noopener noreferrer">
             <span className="eyebrow">Projeto em destaque · Pintura profissional · Curitiba, PR</span>
             <h3>PS Pedrotti | Pintura Profissional em Curitiba</h3>
