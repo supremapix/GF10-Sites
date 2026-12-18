@@ -339,6 +339,87 @@ export const startingGuides: Editorial[] = [
       "Na GF10, o site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
   },
 
+  {
+    slug: "site-para-oficinas-mecanicas-em-curitiba",
+    title: "Site para oficinas mecânicas e auto centers em Curitiba: serviços, marcas e orçamento pelo WhatsApp",
+    description:
+      "Site para oficinas mecânicas em Curitiba por R$ 1.680, com 60 meses de hospedagem, páginas por serviço, marcas atendidas e divulgação a partir de R$ 220/mês.",
+    intro:
+      "Quem está com o carro parado não pesquisa com calma: procura a oficina pelo serviço — troca de óleo, freio, suspensão, injeção eletrônica, revisão — mais o bairro, e chama a primeira que responde com clareza. A GF10 cria sites para oficinas mecânicas e auto centers em Curitiba com uma página para cada serviço real, as marcas e modelos que a oficina atende, endereço, horários, se faz busca e entrega, e o botão de WhatsApp já pedindo modelo, ano e sintoma do carro. É a estrutura que transforma a busca de emergência em orçamento com contexto, em vez de ligação genérica.",
+    related: "sites-e-landing-pages",
+    sections: [
+      {
+        title: "O que o site da oficina precisa responder em segundos",
+        text: "Na primeira tela, o motorista confirma o nome da oficina, os serviços, o bairro e o caminho para o contato. Depois vêm as páginas de cada serviço — revisão, freios, suspensão, embreagem, motor, injeção eletrônica, ar-condicionado, elétrica e os demais que a oficina realmente executa — explicando o que o serviço cobre, sinais de que o carro precisa dele e o que informar para receber o orçamento. O bloco de marcas e modelos atendidos mostra a especialização real da casa, sem prometer o que ela não faz. Endereço com mapa, horário de funcionamento, se há sala de espera e se a oficina busca e entrega o carro completam a decisão de quem está comparando duas ou três opções no celular.",
+      },
+      {
+        title: "Serviço + bairro: como o cliente de Curitiba pesquisa",
+        text: "A busca raramente é pelo nome da oficina: é pelo serviço mais o bairro, como troca de óleo no Boqueirão, freio no Portão ou oficina mecânica no CIC. Por isso o site organiza uma página própria para cada serviço, com as dúvidas reais daquele serviço respondidas, e descreve a área real de atendimento para o Google e as IAs entenderem o que a oficina faz e onde ela está. A divulgação mensal mantém os artigos vivos, respondendo às perguntas que chegam no balcão — barulho ao frear, luz da injeção acesa, revisão antes de viajar — e reforçando os serviços de maior margem da oficina.",
+      },
+      {
+        title: "Quanto custa o site da oficina: valor publicado e escopo claro",
+        text: "O site profissional da GF10 custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua, com páginas por serviço e artigos que respondem às buscas dos motoristas, parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Sistemas de ordem de serviço, controle de peças e loja virtual de autopeças são avaliados por escopo, porque não fazem parte do site institucional. No mercado, há desenvolvedores cobrando valores maiores só pelo site, com hospedagem e domínio pagos à parte pelo dono da oficina; compare sempre a entrega item a item: páginas, textos, fotos, quem fica com domínio e acessos e o que é cobrado todo mês.",
+      },
+      {
+        title: "Agências de nicho automotivo x site próprio com divulgação contínua",
+        text: "Existem agências especializadas só no ramo automotivo, focadas em anúncios pagos e redes sociais, com valor de entrada mais mensalidade de gestão e a verba dos anúncios paga à parte. É um caminho válido para quem quer campanha imediata. O caminho da GF10 é outro: primeiro o ativo próprio — site completo, com preço publicado e hospedagem longa incluída — e depois a divulgação orgânica contínua por serviço e bairro, que continua trabalhando sem depender de verba de anúncio todo mês. Os dois modelos podem coexistir; o que a oficina não pode é ficar sem endereço próprio que o Google e as IAs consigam ler, citar e recomendar.",
+      },
+      {
+        title: "Do Instagram e da indicação para o orçamento com contexto",
+        text: "Grande parte dos clientes chega por indicação e confere a oficina no Google antes de chamar. O site é onde essa conferência acontece: serviços explicados, marcas atendidas, fotos reais da estrutura e contato em um toque. O link vai para o Perfil da Empresa no Google, para a bio do Instagram e para a assinatura do WhatsApp, e cada página de serviço leva à conversa já dizendo o serviço, o modelo e o ano do carro. A oficina recebe menos pergunta genérica e mais pedido de orçamento pronto para responder, sem depender de postar todos os dias.",
+      },
+      {
+        title: "Outras pessoas pesquisaram",
+        text: "Quem procura site para oficina mecânica em Curitiba também pesquisa: quanto custa um site para auto center, site para oficina com agendamento de revisão, como aparecer no Google Maps sendo oficina, marketing para oficina mecânica, site para loja de pneus e divulgação para oficinas no Instagram e no Google. Cada busca pede uma resposta direta. É assim que estruturamos o conteúdo: uma intenção por página, informação verificável, serviços reais e caminho curto até o WhatsApp da oficina.",
+      },
+      {
+        title: "Perguntas frequentes sobre site para oficinas",
+        text: "Vocês escrevem os textos da oficina? Organizamos o conteúdo com você a partir dos serviços reais, das marcas que atende e das dúvidas que chegam no balcão. O site faz orçamento automático de peças? Não: orçamento depende de peça e mão de obra do carro concreto; o site leva o cliente ao WhatsApp já com serviço, modelo, ano e sintoma informados. Vocês garantem clientes pelo Google? Não prometemos posição nem volume; entregamos estrutura, conteúdo e divulgação contínua para disputar as buscas de serviço e bairro. Como começo? Pelo WhatsApp (41) 99272-1004, contando seus serviços e onde a oficina atende.",
+      },
+    ],
+    question: "Quanto custa um site para oficina mecânica ou auto center em Curitiba?",
+    answer:
+      "Na GF10, o site profissional para oficinas custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua com páginas por serviço e por bairro parte de R$ 220/mês, com mínimo de 11 localidades. Sistemas de ordem de serviço e loja de peças são avaliados por escopo.",
+  },
+  {
+    slug: "criacao-de-sites-em-araucaria",
+    title: "Criação de sites em Araucária e na Região Metropolitana de Curitiba",
+    description:
+      "Criação de sites em Araucária: site profissional por R$ 1.680 com 60 meses de hospedagem e divulgação a partir de R$ 220/mês em 11 localidades.",
+    intro:
+      "Araucária é um dos polos industriais do Paraná, com a refinaria na Rodovia do Xisto, indústrias, prestadores de serviço para essas indústrias e um comércio que atende a cidade inteira e a vizinha Curitiba. A GF10 cria sites profissionais para empresas de Araucária com atendimento remoto, conteúdo por serviço e por área real de atendimento e contato direto pelo WhatsApp, para quem pesquisa pelo seu serviço na cidade encontrar uma página clara, com preço quando ele existe e caminho curto para pedir orçamento.",
+    related: "sites-e-landing-pages",
+    sections: [
+      {
+        title: "Site para quem vende e atende em Araucária",
+        text: "Quem procura um serviço em Araucária quer saber se você atende no bairro dele, o que está incluído e como falar com você. O site organiza isso por serviço e por cobertura real: Centro, Fazenda Velha, Costeira, Campina da Barra, Barigui, São Miguel, Capela Velha, Porto das Laranjeiras, Tindiquera, Iguaçu e demais bairros onde sua empresa realmente trabalha, sem inventar unidade onde não existe. Para quem presta serviço a indústrias, o site apresenta catálogo, certificações e formulário de cotação com a seriedade que o comprador industrial exige; para o comércio e os serviços locais, apresenta serviços, horários e o caminho direto para o WhatsApp.",
+      },
+      {
+        title: "Investimento publicado para empresas de Araucária",
+        text: "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. Para continuar aparecendo nas buscas da cidade e da região, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas localidades onde sua empresa atende. Lojas virtuais, catálogos técnicos, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor. Em Araucária, as agências encontradas nas buscas trabalham principalmente com anúncios, redes sociais e pacotes mensais sem preço de site publicado; compare propostas pelo que será entregue: páginas, textos, fotos, quem controla domínio e acessos e o que volta a ser cobrado todo mês.",
+      },
+      {
+        title: "Araucária, Curitiba e RMC: uma cobertura, várias buscas",
+        text: "Muita empresa de Araucária atende a capital e a região ao mesmo tempo — o cliente de Contenda, da Lapa, de Campo Largo, de Fazenda Rio Grande e de Curitiba pesquisa pela cidade onde ele está. O site pode ter páginas próprias para Araucária, Curitiba, Campo Largo, Fazenda Rio Grande, São José dos Pinhais e Contenda, sempre com conteúdo útil e diferente para cada contexto, nunca a mesma página trocando só o nome da cidade. É esse conteúdo contínuo que ajuda o Google e as IAs a entenderem onde você atende e pelo que sua empresa deve ser lembrada.",
+      },
+      {
+        title: "Indústria, prestadores e comércio: o mesmo site, leituras diferentes",
+        text: "Araucária mistura públicos que quase nenhuma outra cidade da região mistura na mesma proporção: o comprador de uma indústria, que pede catálogo técnico, certificações e cotação formal; o prestador que atende essas indústrias e precisa provar capacidade; e a família que compra no comércio local e decide pelo celular. O site organiza trilhas para cada um — páginas técnicas para o B2B, páginas de serviço e bairro para o consumidor local — sem misturar as mensagens e sem esconder o contato de nenhum dos dois.",
+      },
+      {
+        title: "Do WhatsApp e das redes sociais para o site próprio",
+        text: "Se hoje os pedidos chegam por indicação, Instagram e WhatsApp, o site entra para organizar o que essas conversas repetem: serviços, exemplos, área atendida, horários e dúvidas frequentes. O link do site vai para o perfil social, para o Perfil da Empresa no Google e para a assinatura das mensagens, e cada página leva ao WhatsApp já dizendo qual serviço despertou interesse e em qual cidade. Você não abandona o que funciona; ganha um endereço próprio que o Google e as IAs conseguem ler, citar e recomendar.",
+      },
+      {
+        title: "Perguntas frequentes de empresas de Araucária",
+        text: "Vocês têm escritório em Araucária? O projeto é conduzido remotamente, com briefing, materiais e aprovações pelo WhatsApp, o que funciona igual para Araucária e para qualquer cidade da região, sem confundir cobertura com presença física. Preciso de uma página para cada bairro? Só onde há atendimento real e conteúdo próprio; começamos pelas localidades prioritárias. O site aparece no Google? Trabalhamos estrutura, conteúdo e divulgação contínua para disputar as buscas, sem prometer posição. Como começo? Pelo WhatsApp (41) 99272-1004, contando seu serviço e as cidades que atende.",
+      },
+    ],
+    question: "Quanto custa criar um site em Araucária?",
+    answer:
+      "Na GF10, o site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
+  },
+
 ];
 
 export const startRelatedLinks = [

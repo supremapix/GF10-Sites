@@ -5,6 +5,16 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/site-para-oficinas-mecanicas-em-curitiba",
+      "destination": "/guias/site-para-oficinas-mecanicas-em-curitiba",
+      "permanent": true
+    },
+    {
+      "source": "/criacao-de-sites-em-araucaria",
+      "destination": "/guias/criacao-de-sites-em-araucaria",
+      "permanent": true
+    },
+    {
       "source": "/site-para-advogados-em-curitiba",
       "destination": "/guias/site-para-advogados-em-curitiba",
       "permanent": true

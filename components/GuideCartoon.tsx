@@ -185,6 +185,42 @@ const stories: Record<
       ],
     ],
   },
+  "site-para-oficinas-mecanicas-em-curitiba": {
+    asset: "site-para-oficinas-mecanicas-curitiba",
+    alt: "Mecânico em oficina em Curitiba mostrando o site da oficina no tablet ao cliente ao lado do carro no elevador. GF10, criação de sites, WhatsApp (41) 99272-1004, Curitiba – PR, atendimento remoto.",
+    steps: [
+      [
+        "Serviços e marcas claros",
+        "Páginas por serviço real e bloco de marcas e modelos atendidos, para o motorista decidir em segundos.",
+      ],
+      [
+        "Investimento claro",
+        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+      ],
+      [
+        "Orçamento com contexto",
+        "O WhatsApp já chega com serviço, modelo, ano e sintoma do carro informados pelo visitante.",
+      ],
+    ],
+  },
+  "criacao-de-sites-em-araucaria": {
+    asset: "criacao-de-sites-araucaria",
+    alt: "Dono de loja de suprimentos industriais em Araucária mostrando o site da empresa no celular em frente à loja. GF10, criação de sites, WhatsApp (41) 99272-1004, Curitiba – PR, atendimento remoto.",
+    steps: [
+      [
+        "Sua cidade, sua página",
+        "Conteúdo por serviço e por área real de atendimento em Araucária e na Região Metropolitana.",
+      ],
+      [
+        "Investimento claro",
+        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+      ],
+      [
+        "Pedido pelo WhatsApp",
+        "O visitante confirma a cobertura e inicia a conversa já com o serviço e a cidade na mensagem.",
+      ],
+    ],
+  },
 };
 
 export default function GuideCartoon({ slug }: { slug: string }) {
