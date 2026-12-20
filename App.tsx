@@ -396,6 +396,12 @@ function Home() {
             <p>Site da Bruno Pinturas com páginas de pintura residencial, comercial e predial, galeria ilustrativa e orçamento pelo WhatsApp.</p>
             <span className="text-link">Visitar o site da Bruno Pinturas <Arrow /></span>
           </a>
+          <a id="trivolt" href="https://trivolt.site1.digital/" target="_blank" rel="noopener noreferrer">
+            <span className="eyebrow">Catálogo digital · Mobilidade elétrica</span>
+            <h3>Trivolt | Scooters e triciclo elétrico</h3>
+            <p>Catálogo da Trivolt com fotos ampliáveis, filtros por tipo de veículo e a oferta em destaque.</p>
+            <span className="text-link">Visitar o catálogo da Trivolt <Arrow /></span>
+          </a>
           <a id="ps-pedrotti-pintura-curitiba" href="https://psp.site1.digital/" target="_blank" rel="noopener noreferrer">
             <span className="eyebrow">Projeto em destaque · Pintura profissional · Curitiba, PR</span>
             <h3>PS Pedrotti | Pintura Profissional em Curitiba</h3>
