@@ -221,6 +221,42 @@ const stories: Record<
       ],
     ],
   },
+  "site-para-restaurantes-em-curitiba": {
+    asset: "site-para-restaurantes-curitiba",
+    alt: "Dono de restaurante em Curitiba mostrando o site e o cardápio digital da casa no tablet ao casal de clientes no salão. GF10, criação de sites, WhatsApp (41) 99272-1004, Curitiba – PR, atendimento remoto.",
+    steps: [
+      [
+        "Cardápio que o Google lê",
+        "Pratos, preços e ocasiões em páginas de texto, não em PDF: a busca por cozinha e bairro encontra a sua casa.",
+      ],
+      [
+        "Investimento claro",
+        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+      ],
+      [
+        "Reserva com contexto",
+        "O WhatsApp já chega com data, horário e número de pessoas informados pelo visitante.",
+      ],
+    ],
+  },
+  "criacao-de-sites-em-fazenda-rio-grande": {
+    asset: "criacao-de-sites-fazenda-rio-grande",
+    alt: "Dono de loja em Fazenda Rio Grande mostrando o site da empresa no celular em frente à loja em rua comercial da cidade. GF10, criação de sites, WhatsApp (41) 99272-1004, Curitiba – PR, atendimento remoto.",
+    steps: [
+      [
+        "Sua cidade, sua página",
+        "Conteúdo por serviço e por área real de atendimento em Fazenda Rio Grande e na Região Metropolitana.",
+      ],
+      [
+        "Investimento claro",
+        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+      ],
+      [
+        "Pedido pelo WhatsApp",
+        "O visitante confirma a cobertura e inicia a conversa já com o serviço e o bairro na mensagem.",
+      ],
+    ],
+  },
 };
 
 export default function GuideCartoon({ slug }: { slug: string }) {

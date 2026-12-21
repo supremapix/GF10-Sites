@@ -5,6 +5,16 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/site-para-restaurantes-em-curitiba",
+      "destination": "/guias/site-para-restaurantes-em-curitiba",
+      "permanent": true
+    },
+    {
+      "source": "/criacao-de-sites-em-fazenda-rio-grande",
+      "destination": "/guias/criacao-de-sites-em-fazenda-rio-grande",
+      "permanent": true
+    },
+    {
       "source": "/site-para-oficinas-mecanicas-em-curitiba",
       "destination": "/guias/site-para-oficinas-mecanicas-em-curitiba",
       "permanent": true
