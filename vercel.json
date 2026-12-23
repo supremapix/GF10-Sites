@@ -5,6 +5,16 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/site-para-pet-shops-em-curitiba",
+      "destination": "/guias/site-para-pet-shops-em-curitiba",
+      "permanent": true
+    },
+    {
+      "source": "/criacao-de-sites-em-campo-largo",
+      "destination": "/guias/criacao-de-sites-em-campo-largo",
+      "permanent": true
+    },
+    {
       "source": "/site-para-restaurantes-em-curitiba",
       "destination": "/guias/site-para-restaurantes-em-curitiba",
       "permanent": true

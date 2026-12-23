@@ -257,6 +257,42 @@ const stories: Record<
       ],
     ],
   },
+  "site-para-pet-shops-em-curitiba": {
+    asset: "site-para-pet-shops-curitiba",
+    alt: "Dono de pet shop em Curitiba atendendo cliente com cachorro no balcão da loja. GF10, criação de sites, WhatsApp (41) 99272-1004, Curitiba – PR, atendimento remoto.",
+    steps: [
+      [
+        "Agendamento sem telefone ocupado",
+        "O tutor agenda banho e tosa pelo WhatsApp já informando pet, raça, porte, serviço e horário de preferência.",
+      ],
+      [
+        "Investimento claro",
+        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+      ],
+      [
+        "Serviço + bairro",
+        "Páginas e artigos por serviço e bairro fazem a loja aparecer quando o tutor pesquisa perto de casa.",
+      ],
+    ],
+  },
+  "criacao-de-sites-em-campo-largo": {
+    asset: "criacao-de-sites-campo-largo",
+    alt: "Comerciante em frente à loja em rua comercial de Campo Largo com o celular na mão, mostrando o site da empresa. GF10, criação de sites, WhatsApp (41) 99272-1004, Curitiba – PR, atendimento remoto.",
+    steps: [
+      [
+        "Sua cidade, sua página",
+        "Conteúdo por serviço e por área real de atendimento em Campo Largo e na Região Metropolitana.",
+      ],
+      [
+        "Investimento claro",
+        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+      ],
+      [
+        "Pedido pelo WhatsApp",
+        "O visitante confirma a cobertura e inicia a conversa já com o serviço e o bairro na mensagem.",
+      ],
+    ],
+  },
 };
 
 export default function GuideCartoon({ slug }: { slug: string }) {

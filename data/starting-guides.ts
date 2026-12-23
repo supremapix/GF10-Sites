@@ -505,6 +505,91 @@ export const startingGuides: Editorial[] = [
       "Na GF10, o site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
   },
 
+  {
+    slug: "site-para-pet-shops-em-curitiba",
+    title: "Site para pet shops em Curitiba: banho e tosa, catálogo e agendamento pelo WhatsApp",
+    description:
+      "Site para pet shops em Curitiba por R$ 1.680, com 60 meses de hospedagem, catálogo, agendamento de banho e tosa e divulgação a partir de R$ 220/mês.",
+    intro:
+      "Quem tem cachorro ou gato em Curitiba pesquisa pelo serviço mais o bairro — banho e tosa no Boqueirão, pet shop no Água Verde, clínica veterinária no Portão — confere serviços, preços de banho, avaliações e agenda em minutos, quase sempre pelo celular. A GF10 cria sites para pet shops, banho e tosa e clínicas veterinárias de bairro em Curitiba com catálogo de produtos e serviços, página de agendamento de banho e tosa pelo WhatsApp, planos e pacotes explicados, endereço com mapa, horários e o botão de contato já pedindo nome do pet, raça, porte e serviço desejado. É a estrutura que transforma a busca do tutor em agendamento e compra, em vez de visita perdida para o pet shop da rua de cima.",
+    related: "sites-e-landing-pages",
+    sections: [
+      {
+        title: "O que o site do pet shop precisa responder em segundos",
+        text: "Na primeira tela, o tutor confirma o nome da loja, os serviços que ela faz, o bairro e o caminho para agendar. Depois vêm a lista de serviços com o que cada um inclui — banho, tosa higiênica, tosa na tesoura, hidratação, corte de unhas, limpeza de ouvido —, os produtos que a loja vende, se há atendimento veterinário, táxi dog, hospedagem ou creche, os horários de funcionamento e as formas de pagamento. Quem procura banho e tosa no Boqueirão para o sábado decide diferente de quem procura uma clínica veterinária no Água Verde com plantão: o site organiza essas respostas por serviço e por necessidade, sem esconder o WhatsApp atrás de três cliques.",
+      },
+      {
+        title: "Agendamento de banho e tosa pelo WhatsApp, sem telefone ocupado",
+        text: "O gargalo de todo pet shop é o telefone tocando no meio do banho. No site, o botão de agendamento abre a conversa no WhatsApp já pedindo nome do tutor, nome e raça do pet, porte, serviço desejado e dia e horário de preferência. A equipe confirma e encaixa na agenda sem interromper o atendimento, e o cliente recebe o retorno com a confirmação e as orientações — jejum quando houver procedimento, carteirinha de vacinação para hospedagem e creche, o que levar no primeiro banho. Menos ligação perdida, menos horário vazio e uma agenda que se organiza sozinha ao longo do dia.",
+      },
+      {
+        title: "Serviço + bairro: como o tutor de Curitiba pesquisa",
+        text: "A busca raramente é pelo nome da loja: é pelo serviço mais o bairro, como banho e tosa no Boqueirão, pet shop no Água Verde, tosa higiênica no Pinheirinho, clínica veterinária no Portão ou ração com entrega no Santa Felicidade. Por isso a divulgação mensal mantém artigos que respondem às perguntas reais de quem tem pet — de quanto em quanto tempo dar banho no cachorro, como funciona o pacote mensal de banhos, o que observar ao escolher uma creche — e reforça as páginas dos serviços de maior procura e margem da loja, bairro a bairro, sem prometer posição no Google.",
+      },
+      {
+        title: "Catálogo de produtos e serviços que o Google consegue ler",
+        text: "Foto de prateleira no Instagram não aparece nas buscas. No site, cada linha vira texto que o Google e as IAs conseguem ler, citar e recomendar: rações por porte e idade, petiscos, brinquedos, itens de higiene, farmácia veterinária básica e os serviços da casa, com descrição clara do que está incluído. O pet shop atualiza itens e condições sem depender de agência, e o mesmo endereço vai para o Perfil da Empresa no Google, para a bio do Instagram e para o cartão da loja, sempre igual e sempre atual. Quem pesquisa um produto ou serviço específico encontra a sua loja, e não só as grandes redes.",
+      },
+      {
+        title: "Quanto custa o site do pet shop: valor publicado e escopo claro",
+        text: "O site profissional da GF10 custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua, com páginas por serviço e bairro e artigos que respondem às buscas dos tutores, parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Catálogo de produtos e serviços e agendamento pelo WhatsApp estão dentro do escopo do site; loja virtual completa com pagamento online, sistema de agenda com confirmação automática e gestão de prontuário veterinário são avaliados por escopo, porque não fazem parte do site institucional. Compare sempre a entrega item a item: páginas, catálogo, quem fica com domínio e acessos e o que é cobrado todo mês.",
+      },
+      {
+        title: "Site próprio x marketplaces e plataformas de agendamento",
+        text: "Marketplaces de produtos pet e plataformas de agendamento resolvem uma parte do problema, mas cobram comissão ou mensalidade e mantêm o cliente dentro da plataforma: é ela que aparece na busca, não a sua loja. O caminho da GF10 é outro: primeiro o ativo próprio — site completo com catálogo, serviços e preço publicado e hospedagem longa incluída — e depois a divulgação orgânica contínua por serviço e bairro, que continua trabalhando sem comissão por agendamento. Os modelos podem coexistir; o que o pet shop não pode é ficar sem endereço próprio que o Google e as IAs consigam ler, citar e recomendar quando o tutor pergunta onde dar banho no cachorro no bairro dele.",
+      },
+      {
+        title: "Outras pessoas pesquisaram",
+        text: "Quem procura site para pet shop em Curitiba também pesquisa: quanto custa um site para banho e tosa, como aparecer no Google Maps sendo pet shop, marketing para pet shops, site para clínica veterinária com agendamento online, divulgação para creche e hotel de cachorros e como vender ração pela internet. Cada busca pede uma resposta direta. É assim que estruturamos o conteúdo: uma intenção por página, informação verificável, serviços reais da loja e caminho curto até o agendamento.",
+      },
+      {
+        title: "Perguntas frequentes sobre site para pet shops",
+        text: "Vocês escrevem os textos da loja? Organizamos o conteúdo com você a partir dos serviços reais, dos produtos que a loja trabalha e das dúvidas que chegam no balcão. Consigo atualizar o catálogo sozinho? Sim: o catálogo é feito para a loja alterar itens e condições sem depender de ninguém. O site substitui os marketplaces? Não necessariamente: ele concentra agendamentos e pedidos diretos pelo WhatsApp, sem comissão, e convive com os marketplaces. Clínica veterinária pode ter site normalmente? Sim; o site apresenta serviços, equipe e estrutura, e qualquer publicidade segue as normas do conselho de medicina veterinária, sem promessas de resultado. Vocês garantem clientes pelo Google? Não prometemos posição nem volume; entregamos estrutura, conteúdo e divulgação contínua para disputar as buscas de serviço e bairro. Como começo? Pelo WhatsApp (41) 99272-1004, contando seus serviços e onde a loja fica.",
+      },
+    ],
+    question: "Quanto custa um site para pet shop em Curitiba?",
+    answer:
+      "Na GF10, o site profissional para pet shops, banho e tosa e clínicas veterinárias custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua com páginas por serviço e bairro parte de R$ 220/mês, com mínimo de 11 localidades. Loja virtual completa, sistema de agenda automática e prontuário veterinário são avaliados por escopo.",
+  },
+  {
+    slug: "criacao-de-sites-em-campo-largo",
+    title: "Criação de sites em Campo Largo e na Região Metropolitana de Curitiba",
+    description:
+      "Criação de sites em Campo Largo: site profissional por R$ 1.680 com 60 meses de hospedagem e divulgação a partir de R$ 220/mês em 11 localidades.",
+    intro:
+      "Campo Largo é a cidade da cerâmica e da porcelana, cortada pela BR-277, com comércio forte no Centro, indústria conhecida no país inteiro e moradores que consomem na própria cidade e em Curitiba. A GF10 cria sites profissionais para empresas de Campo Largo com atendimento remoto, conteúdo por serviço e por área real de atendimento e contato direto pelo WhatsApp, para quem pesquisa pelo seu serviço na cidade encontrar uma página clara, com preço quando ele existe e caminho curto para pedir orçamento.",
+    related: "sites-e-landing-pages",
+    sections: [
+      {
+        title: "Site para quem vende e atende em Campo Largo",
+        text: "Quem procura um serviço em Campo Largo quer saber se você atende no bairro dele, o que está incluído e como falar com você. O site organiza isso por serviço e por cobertura real: Centro, Vila Bancária, Itaqui, Jardim Social, Bom Jesus, Rivabem, Ouro Verde do Oeste, Vila Ferrari e demais bairros e distritos onde sua empresa realmente trabalha, sem inventar unidade onde não existe. Para o comércio do Centro e da BR-277, o site apresenta produtos, horários e o caminho direto para o WhatsApp; para prestadores, cerâmicas e indústrias, apresenta serviços, capacidade e formulário de cotação com a seriedade que o comprador exige.",
+      },
+      {
+        title: "Investimento publicado para empresas de Campo Largo",
+        text: "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. Para continuar aparecendo nas buscas da cidade e da região, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas localidades onde sua empresa atende. Lojas virtuais, catálogos, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor. Nas buscas da cidade predominam agências de fora e pacotes mensais sem preço de site publicado; compare propostas pelo que será entregue: páginas, textos, fotos, quem controla domínio e acessos e o que volta a ser cobrado todo mês.",
+      },
+      {
+        title: "Campo Largo, Curitiba e RMC: uma cobertura, várias buscas",
+        text: "Muita empresa de Campo Largo atende a capital e a região ao mesmo tempo — o cliente de Curitiba, de Araucária, de São José dos Pinhais e de Balsa Nova pesquisa pela cidade onde ele está. O site pode ter páginas próprias para Campo Largo, Curitiba, Araucária e São José dos Pinhais, sempre com conteúdo útil e diferente para cada contexto, nunca a mesma página trocando só o nome da cidade. É esse conteúdo contínuo que ajuda o Google e as IAs a entenderem onde você atende e pelo que sua empresa deve ser lembrada.",
+      },
+      {
+        title: "Da tradição da cerâmica ao comércio que pesquisa no celular",
+        text: "Campo Largo construiu nome com a cerâmica e a porcelana, e hoje soma comércio, serviços, logística na BR-277 e indústrias de vários portes. Quem compra — do morador que procura uma loja no Centro ao comprador de outra cidade pesquisando um fornecedor — confere tudo pelo celular antes de ligar. A empresa que só existe no Instagram e na indicação disputa esse cliente em desvantagem, porque ele não tem referência nenhuma além do Google. O site próprio, com serviços explicados, área atendida e avaliações organizadas, é o que transforma essa busca em primeiro contato com a sua empresa, e não com a do concorrente.",
+      },
+      {
+        title: "Do WhatsApp e das redes sociais para o site próprio",
+        text: "Se hoje os pedidos chegam por indicação, Instagram e WhatsApp, o site entra para organizar o que essas conversas repetem: serviços, exemplos, área atendida, horários e dúvidas frequentes. O link do site vai para o perfil social, para o Perfil da Empresa no Google e para a assinatura das mensagens, e cada página leva ao WhatsApp já dizendo qual serviço despertou interesse e em qual bairro. Você não abandona o que funciona; ganha um endereço próprio que o Google e as IAs conseguem ler, citar e recomendar.",
+      },
+      {
+        title: "Perguntas frequentes de empresas de Campo Largo",
+        text: "Vocês têm escritório em Campo Largo? O projeto é conduzido remotamente, com briefing, materiais e aprovações pelo WhatsApp, o que funciona igual para Campo Largo e para qualquer cidade da região, sem confundir cobertura com presença física. Preciso de uma página para cada bairro? Só onde há atendimento real e conteúdo próprio; começamos pelas localidades prioritárias. O site aparece no Google? Trabalhamos estrutura, conteúdo e divulgação contínua para disputar as buscas, sem prometer posição. Como começo? Pelo WhatsApp (41) 99272-1004, contando seu serviço e as cidades que atende.",
+      },
+    ],
+    question: "Quanto custa criar um site em Campo Largo?",
+    answer:
+      "Na GF10, o site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
+  },
+
 ];
 
 export const startRelatedLinks = [
