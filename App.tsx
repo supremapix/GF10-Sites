@@ -390,6 +390,12 @@ function Home() {
           <p>Do espaço de eventos à consultoria de consórcios, cada site organiza as informações para facilitar o contato.</p>
         </div>
         <div className="guide-list">
+          <a id="reformas-pizzoo" href="https://reformas.pizzoo.com.br/" target="_blank" rel="noopener noreferrer">
+            <span className="eyebrow">Projeto em destaque · Construção e reformas</span>
+            <h3>Reformas Pizzoo | Gerenciamento de obras</h3>
+            <p>Site da Pizzo Empreiteira em Balneário Camboriú, com reformas, drywall, steel frame e gerenciamento de obras.</p>
+            <span className="text-link">Visitar o site Reformas Pizzoo <Arrow /></span>
+          </a>
           <a id="bruno-pinturas" href="https://bpinturas.site1.digital/" target="_blank" rel="noopener noreferrer">
             <span className="eyebrow">Projeto em destaque · Pintura profissional</span>
             <h3>Bruno Pinturas | Pintura de alto padrão</h3>
