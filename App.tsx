@@ -390,6 +390,12 @@ function Home() {
           <p>Do espaço de eventos à consultoria de consórcios, cada site organiza as informações para facilitar o contato.</p>
         </div>
         <div className="guide-list">
+          <a id="comfort-divisorias" href="https://www.comfortdivisorias.com.br/" target="_blank" rel="noopener noreferrer">
+            <span className="eyebrow">Projeto em destaque · Divisórias e forros</span>
+            <h3>Comfort Divisórias | Divisórias e forros em Curitiba</h3>
+            <p>Site da Comfort Divisórias, com catálogo de Eucatex, drywall, naval, forros e sancas para Curitiba e região metropolitana.</p>
+            <span className="text-link">Visitar o site Comfort Divisórias <Arrow /></span>
+          </a>
           <a id="reformas-pizzoo" href="https://reformas.pizzoo.com.br/" target="_blank" rel="noopener noreferrer">
             <span className="eyebrow">Projeto em destaque · Construção e reformas</span>
             <h3>Reformas Pizzoo | Gerenciamento de obras</h3>
