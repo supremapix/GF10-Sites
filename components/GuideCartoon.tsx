@@ -293,6 +293,42 @@ const stories: Record<
       ],
     ],
   },
+  "site-para-saloes-de-beleza-em-curitiba": {
+    asset: "site-para-saloes-de-beleza-curitiba",
+    alt: "Cabeleireira mostrando o site do salão no celular para a cliente na cadeira, com espelhos, esmaltes e maquiagem ao fundo, em Curitiba. GF10, criação de sites, WhatsApp (41) 99272-1004, Curitiba – PR, atendimento remoto.",
+    steps: [
+      [
+        "Agendamento sem telefone ocupado",
+        "A cliente agenda pelo WhatsApp já informando serviço, profissional e dia e horário de preferência.",
+      ],
+      [
+        "Investimento claro",
+        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+      ],
+      [
+        "Serviço + bairro",
+        "Páginas e artigos por serviço e bairro fazem o salão aparecer quando a cliente pesquisa perto de casa.",
+      ],
+    ],
+  },
+  "criacao-de-sites-em-almirante-tamandare": {
+    asset: "criacao-de-sites-almirante-tamandare",
+    alt: "Comerciante em frente à loja em rua comercial de Almirante Tamandaré com o celular na mão, mostrando o site da empresa. GF10, criação de sites, WhatsApp (41) 99272-1004, Curitiba – PR, atendimento remoto.",
+    steps: [
+      [
+        "Sua cidade, sua página",
+        "Conteúdo por serviço e por área real de atendimento em Almirante Tamandaré e na Região Metropolitana.",
+      ],
+      [
+        "Investimento claro",
+        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+      ],
+      [
+        "Pedido pelo WhatsApp",
+        "O visitante confirma a cobertura e inicia a conversa já com o serviço e o bairro na mensagem.",
+      ],
+    ],
+  },
 };
 
 export default function GuideCartoon({ slug }: { slug: string }) {

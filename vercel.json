@@ -5,6 +5,16 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/site-para-saloes-de-beleza-em-curitiba",
+      "destination": "/guias/site-para-saloes-de-beleza-em-curitiba",
+      "permanent": true
+    },
+    {
+      "source": "/criacao-de-sites-em-almirante-tamandare",
+      "destination": "/guias/criacao-de-sites-em-almirante-tamandare",
+      "permanent": true
+    },
+    {
       "source": "/site-para-pet-shops-em-curitiba",
       "destination": "/guias/site-para-pet-shops-em-curitiba",
       "permanent": true

@@ -590,6 +590,91 @@ export const startingGuides: Editorial[] = [
       "Na GF10, o site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
   },
 
+  {
+    slug: "site-para-saloes-de-beleza-em-curitiba",
+    title: "Site para salões de beleza em Curitiba: catálogo de serviços, fotos e agendamento pelo WhatsApp",
+    description:
+      "Site para salões de beleza e barbearias em Curitiba por R$ 1.680, com 60 meses de hospedagem, catálogo de serviços e divulgação a partir de R$ 220/mês.",
+    intro:
+      "Quem procura um salão em Curitiba pesquisa pelo serviço mais o bairro — corte e escova no Batel, mechas no Água Verde, unha em gel no Portão, barbearia no Centro — confere fotos de trabalhos reais, depoimentos, endereço no mapa e agenda em minutos, quase sempre pelo celular. Levantamento recente de uma agência local sobre os salões mais bem colocados no Google em Curitiba mostrou que a maioria nem site próprio tem: leva a cliente ao Instagram ou a uma página de links. A GF10 cria sites para salões de beleza, barbearias e espaços de beleza de Curitiba com catálogo de serviços de cabelo, unhas e maquiagem, fotos, depoimentos, endereço com mapa e o botão de agendamento pelo WhatsApp já pedindo serviço, profissional e dia de preferência. É a estrutura que transforma a busca da cliente em horário marcado, em vez de visita perdida para o salão da rua de cima.",
+    related: "sites-e-landing-pages",
+    sections: [
+      {
+        title: "O que o site do salão precisa responder em segundos",
+        text: "Na primeira tela, a cliente confirma o nome do salão, os serviços que ele faz, o bairro e o caminho para agendar. Depois vêm o catálogo de serviços com o que cada um inclui — corte, escova, coloração, mechas, progressiva, tratamento, manicure e pedicure, unha em gel e fibra, design de sobrancelhas, maquiagem para festa e noiva, depilação —, os profissionais e suas especialidades, os horários de funcionamento, as formas de pagamento e onde o salão fica, com mapa. Quem procura mechas no Água Verde para um casamento decide diferente de quem procura uma barbearia no Centro na hora do almoço: o site organiza essas respostas por serviço e por necessidade, sem esconder o WhatsApp atrás de três cliques.",
+      },
+      {
+        title: "Agendamento pelo WhatsApp, sem agenda de papel e sem telefone ocupado",
+        text: "O gargalo de todo salão é a recepção atendendo telefone no meio de um atendimento. No site, o botão de agendamento abre a conversa no WhatsApp já pedindo nome da cliente, serviço desejado, profissional de preferência e dia e horário. A equipe confirma e encaixa na agenda sem interromper quem está na cadeira, e a cliente recebe a confirmação com as orientações — chegar com o cabelo seco para avaliação de mechas, retirar o esmalte antigo antes da unha em gel, o que levar no teste de maquiagem de noiva. Menos ligação perdida, menos furo na agenda e menos horário vazio em dia de semana.",
+      },
+      {
+        title: "Serviço + bairro: como a cliente de Curitiba pesquisa",
+        text: "A busca raramente é pelo nome do salão: é pelo serviço mais o bairro, como salão de beleza no Batel, progressiva no Boqueirão, manicure no Pinheirinho, maquiagem para festa no Santa Felicidade ou barbearia no Bigorrilho. Por isso a divulgação mensal mantém artigos que respondem às perguntas reais de quem cuida do cabelo e das unhas — de quanto em quanto tempo retocar as mechas, como funciona o cronograma capilar, quanto dura a unha em gel — e reforça as páginas dos serviços de maior procura e margem do salão, bairro a bairro, sem prometer posição no Google.",
+      },
+      {
+        title: "Catálogo de serviços, fotos e depoimentos que o Google consegue ler",
+        text: "Foto no Instagram mostra o trabalho, mas não aparece nas buscas do Google como página de serviço. No site, cada serviço vira texto que o Google e as IAs conseguem ler, citar e recomendar: o que o procedimento faz, para quem é indicado, quanto tempo leva e como agendar. As fotos de trabalhos reais entram com legenda descritiva, e os depoimentos de clientes ficam organizados na página, junto do Perfil da Empresa no Google — é esse conjunto que aparece quando alguém pesquisa salão de beleza no bairro e compara avaliações, distância e serviços antes de chamar. O salão atualiza serviços e condições sem depender de agência, e o mesmo endereço vai para o perfil no Google, para a bio do Instagram e para o cartão do salão.",
+      },
+      {
+        title: "Quanto custa o site do salão: valor publicado e escopo claro",
+        text: "O site profissional da GF10 custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua, com páginas por serviço e bairro e artigos que respondem às buscas das clientes, parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Catálogo de serviços, fotos, depoimentos e agendamento pelo WhatsApp estão dentro do escopo do site; sistema de agenda online com confirmação automática, venda de pacotes e produtos com pagamento online e controle de comissões da equipe são avaliados por escopo, porque não fazem parte do site institucional. Compare sempre a entrega item a item: páginas, catálogo, quem fica com domínio e acessos e o que é cobrado todo mês.",
+      },
+      {
+        title: "Site próprio x plataformas de agendamento e páginas de links",
+        text: "Plataformas de agendamento e de catálogo digital resolvem uma parte do problema, mas cobram mensalidade e mantêm a cliente dentro da plataforma: é ela que aparece na busca, não o seu salão — e, se a assinatura para, a página some junto. Páginas de links na bio têm o mesmo limite: não têm página por serviço, não ranqueiam por serviço e bairro e não guardam depoimento nenhum. O caminho da GF10 é outro: primeiro o ativo próprio — site completo com catálogo, fotos e preço publicado e hospedagem longa incluída — e depois a divulgação orgânica contínua por serviço e bairro, que continua trabalhando sem mensalidade de plataforma. Os modelos podem coexistir; o que o salão não pode é ficar sem endereço próprio que o Google e as IAs consigam ler, citar e recomendar quando a cliente pergunta onde fazer mechas no bairro dela.",
+      },
+      {
+        title: "Outras pessoas pesquisaram",
+        text: "Quem procura site para salão de beleza em Curitiba também pesquisa: quanto custa um site para salão, como aparecer no Google Maps sendo salão de beleza, marketing para salões e barbearias, agendamento online para salão vale a pena, como divulgar unha em gel e maquiagem para noivas e site para esmalteria. Cada busca pede uma resposta direta. É assim que estruturamos o conteúdo: uma intenção por página, informação verificável, serviços reais do salão e caminho curto até o agendamento.",
+      },
+      {
+        title: "Perguntas frequentes sobre site para salões de beleza",
+        text: "Vocês escrevem os textos do salão? Organizamos o conteúdo com você a partir dos serviços reais, dos profissionais da casa e das dúvidas que chegam na recepção. Consigo atualizar o catálogo sozinho? Sim: serviços, fotos e condições são feitos para o salão alterar sem depender de ninguém. O site substitui o sistema de agenda? Não necessariamente: ele concentra os pedidos de agendamento pelo WhatsApp, sem mensalidade de plataforma, e convive com o sistema que o salão já usa. Barbearia e espaço de beleza seguem a mesma estrutura? Sim: o catálogo muda para os serviços da casa — corte, barba, pigmentação, estética — mantendo agendamento, fotos e depoimentos. Vocês garantem clientes pelo Google? Não prometemos posição nem volume; entregamos estrutura, conteúdo e divulgação contínua para disputar as buscas de serviço e bairro. Como começo? Pelo WhatsApp (41) 99272-1004, contando seus serviços e onde o salão fica.",
+      },
+    ],
+    question: "Quanto custa um site para salão de beleza em Curitiba?",
+    answer:
+      "Na GF10, o site profissional para salões de beleza, barbearias e espaços de beleza custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua com páginas por serviço e bairro parte de R$ 220/mês, com mínimo de 11 localidades. Sistema de agenda online automática, venda online de pacotes e controle de comissões são avaliados por escopo.",
+  },
+  {
+    slug: "criacao-de-sites-em-almirante-tamandare",
+    title: "Criação de sites em Almirante Tamandaré e na Região Metropolitana de Curitiba",
+    description:
+      "Criação de sites em Almirante Tamandaré: site profissional por R$ 1.680 com 60 meses de hospedagem e divulgação a partir de R$ 220/mês em 11 localidades.",
+    intro:
+      "Almirante Tamandaré é a cidade das águas minerais da Região Metropolitana, ligada a Curitiba pela Rodovia dos Minérios (PR-092), com cerca de 120 mil moradores, comércio forte no Centro e muita gente que mora na cidade e trabalha na capital. A GF10 cria sites profissionais para empresas de Almirante Tamandaré com atendimento remoto, conteúdo por serviço e por área real de atendimento e contato direto pelo WhatsApp, para quem pesquisa pelo seu serviço na cidade encontrar uma página clara, com preço quando ele existe e caminho curto para pedir orçamento.",
+    related: "sites-e-landing-pages",
+    sections: [
+      {
+        title: "Site para quem vende e atende em Almirante Tamandaré",
+        text: "Quem procura um serviço em Almirante Tamandaré quer saber se você atende no bairro dele, o que está incluído e como falar com você. O site organiza isso por serviço e por cobertura real: Centro, Tanguá, Tranqueira, Cachoeira, São Venâncio, Jardim Paraíso, Lamenha Grande, Colônia Antônio Prado e demais bairros e distritos onde sua empresa realmente trabalha, sem inventar unidade onde não existe. Para o comércio do Centro e da Rodovia dos Minérios, o site apresenta produtos, horários e o caminho direto para o WhatsApp; para prestadores e indústrias da região do calcário e das águas minerais, apresenta serviços, capacidade e formulário de cotação com a seriedade que o comprador exige.",
+      },
+      {
+        title: "Investimento publicado para empresas de Almirante Tamandaré",
+        text: "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. Para continuar aparecendo nas buscas da cidade e da região, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas localidades onde sua empresa atende. Lojas virtuais, catálogos, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor. Nas buscas da cidade predominam agências locais de marketing e tráfego sem preço de site publicado e agências de Curitiba que atendem a região; compare propostas pelo que será entregue: páginas, textos, fotos, quem controla domínio e acessos e o que volta a ser cobrado todo mês.",
+      },
+      {
+        title: "Almirante Tamandaré, Curitiba e RMC: uma cobertura, várias buscas",
+        text: "Muita empresa de Almirante Tamandaré atende a capital e a região ao mesmo tempo — o cliente de Curitiba, de Colombo, de Rio Branco do Sul e de Campo Magro pesquisa pela cidade onde ele está, e quem mora em Tamandaré e trabalha em Curitiba pesquisa dos dois lados do caminho. O site pode ter páginas próprias para Almirante Tamandaré, Curitiba, Colombo e Rio Branco do Sul, sempre com conteúdo útil e diferente para cada contexto, nunca a mesma página trocando só o nome da cidade. É esse conteúdo contínuo que ajuda o Google e as IAs a entenderem onde você atende e pelo que sua empresa deve ser lembrada.",
+      },
+      {
+        title: "Da tradição das águas minerais ao comércio que pesquisa no celular",
+        text: "Almirante Tamandaré construiu nome com as fontes de água mineral e com a indústria do calcário, e hoje soma comércio, serviços e milhares de moradores que cruzam a Rodovia dos Minérios todos os dias. Quem compra — do morador que procura uma loja no Centro ao comprador de outra cidade pesquisando um fornecedor — confere tudo pelo celular antes de ligar. A empresa que só existe no Instagram e na indicação disputa esse cliente em desvantagem, porque ele não tem referência nenhuma além do Google. O site próprio, com serviços explicados, área atendida e avaliações organizadas, é o que transforma essa busca em primeiro contato com a sua empresa, e não com a do concorrente.",
+      },
+      {
+        title: "Do WhatsApp e das redes sociais para o site próprio",
+        text: "Se hoje os pedidos chegam por indicação, Instagram e WhatsApp, o site entra para organizar o que essas conversas repetem: serviços, exemplos, área atendida, horários e dúvidas frequentes. O link do site vai para o perfil social, para o Perfil da Empresa no Google e para a assinatura das mensagens, e cada página leva ao WhatsApp já dizendo qual serviço despertou interesse e em qual bairro. Você não abandona o que funciona; ganha um endereço próprio que o Google e as IAs conseguem ler, citar e recomendar.",
+      },
+      {
+        title: "Perguntas frequentes de empresas de Almirante Tamandaré",
+        text: "Vocês têm escritório em Almirante Tamandaré? O projeto é conduzido remotamente, com briefing, materiais e aprovações pelo WhatsApp, o que funciona igual para Almirante Tamandaré e para qualquer cidade da região, sem confundir cobertura com presença física. Preciso de uma página para cada bairro? Só onde há atendimento real e conteúdo próprio; começamos pelas localidades prioritárias. O site aparece no Google? Trabalhamos estrutura, conteúdo e divulgação contínua para disputar as buscas, sem prometer posição. Como começo? Pelo WhatsApp (41) 99272-1004, contando seu serviço e as cidades que atende.",
+      },
+    ],
+    question: "Quanto custa criar um site em Almirante Tamandaré?",
+    answer:
+      "Na GF10, o site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
+  },
+
 ];
 
 export const startRelatedLinks = [
