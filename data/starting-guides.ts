@@ -120,14 +120,14 @@ export const startingGuides: Editorial[] = [
     slug: "agencia-digital-em-curitiba",
     title: "Agência digital em Curitiba: site, divulgação e presença no Google",
     description:
-      "Agência digital em Curitiba com site profissional por R$ 1.680, hospedagem por 60 meses e divulgação a partir de R$ 220/mês em 11 bairros ou regiões.",
+      "Agência digital em Curitiba com site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix com desconto; 60 meses de hospedagem KingHost pagos e divulgação a partir de R$ 220/mês em 11 bairros ou regiões.",
     intro:
       "A GF10 é a frente de criação de sites da Suprema Sites Express, com foco em Curitiba, atendimento remoto na Região Metropolitana e em todo o Brasil. O trabalho junta três frentes que costumam andar separadas: um site profissional próprio, conteúdo que explica o que sua empresa faz e divulgação contínua por bairro ou região para ser encontrada no Google e nas respostas das IAs. Sem promessa de posição: o que entregamos é estrutura, conteúdo e constância para disputar essas buscas.",
     related: "seo-tecnico",
     sections: [
       {
         title: "Quanto custa: valores publicados, sem surpresa",
-        text: "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, para manter páginas e conteúdo atualizados nas localidades onde sua empresa atende. Lojas virtuais, aplicativos e sistemas web são avaliados por escopo, porque catálogo, pagamento, entrega e integrações mudam o tamanho do projeto. Antes de fechar, você sabe o que entra, o que é recorrente e quem fica com os acessos do domínio e do site.",
+        text: "O site profissional custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, para manter páginas e conteúdo atualizados nas localidades onde sua empresa atende. Lojas virtuais, aplicativos e sistemas web são avaliados por escopo, porque catálogo, pagamento, entrega e integrações mudam o tamanho do projeto. Antes de fechar, você sabe o que entra, o que é recorrente e quem fica com os acessos do domínio e do site.",
       },
       {
         title: "Site profissional: a base que você controla",
@@ -147,18 +147,18 @@ export const startingGuides: Editorial[] = [
       },
       {
         title: "Perguntas frequentes sobre a GF10 em Curitiba",
-        text: "Vocês atendem fora de Curitiba? Sim, o projeto é conduzido remotamente para a Região Metropolitana e todo o Brasil. O site tem mensalidade? A criação é pagamento único de R$ 1.680 com 60 meses de hospedagem incluídos; a divulgação mensal é um serviço separado, a partir de R$ 220/mês. Vocês garantem primeira posição no Google? Não, nenhuma agência séria garante; garantimos estrutura, conteúdo e rotina de atualização. Preciso já ter textos e fotos? Não, organizamos o material com você a partir do que a empresa já tem. Como começo? Pelo WhatsApp (41) 99272-1004, contando o que sua empresa faz e onde atende.",
+        text: "Vocês atendem fora de Curitiba? Sim, o projeto é conduzido remotamente para a Região Metropolitana e todo o Brasil. O site tem mensalidade? O site tem valor total de R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos; a divulgação mensal é um serviço separado, a partir de R$ 220/mês. Vocês garantem primeira posição no Google? Não, nenhuma agência séria garante; garantimos estrutura, conteúdo e rotina de atualização. Preciso já ter textos e fotos? Não, organizamos o material com você a partir do que a empresa já tem. Como começo? Pelo WhatsApp (41) 99272-1004, contando o que sua empresa faz e onde atende.",
       },
     ],
     question: "Quanto custa contratar a GF10 em Curitiba?",
     answer:
-      "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Lojas, aplicativos e sistemas são orçados por escopo.",
+      "O site profissional custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação contínua parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Lojas, aplicativos e sistemas são orçados por escopo.",
   },
   {
     slug: "criacao-de-sites-em-sao-jose-dos-pinhais",
     title: "Criação de sites em São José dos Pinhais e na Região Metropolitana",
     description:
-      "Criação de sites em São José dos Pinhais e na RMC: site profissional por R$ 1.680 com 60 meses de hospedagem e divulgação a partir de R$ 220/mês.",
+      "Criação de sites em São José dos Pinhais e na RMC: site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix com desconto; 60 meses de hospedagem KingHost pagos e divulgação a partir de R$ 220/mês.",
     intro:
       "Sua empresa atende em São José dos Pinhais, Colombo, Pinhais, Araucária ou outra cidade da Região Metropolitana de Curitiba? A GF10 cria sites profissionais com atendimento remoto, conteúdo por serviço e por localidade e contato direto pelo WhatsApp. O objetivo é simples: quando alguém pesquisar pelo seu serviço na sua cidade, encontrar uma página clara que explique o que você faz, onde atende e como pedir orçamento.",
     related: "sites-e-landing-pages",
@@ -169,7 +169,7 @@ export const startingGuides: Editorial[] = [
       },
       {
         title: "Investimento publicado para a Região Metropolitana",
-        text: "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. Para continuar aparecendo, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas cidades onde sua empresa realmente trabalha. Lojas virtuais, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor.",
+        text: "O site profissional custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. Para continuar aparecendo, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas cidades onde sua empresa realmente trabalha. Lojas virtuais, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor.",
       },
       {
         title: "Curitiba e RMC: uma cobertura, várias buscas",
@@ -186,14 +186,14 @@ export const startingGuides: Editorial[] = [
     ],
     question: "Quanto custa um site para empresa em São José dos Pinhais?",
     answer:
-      "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
+      "O site profissional custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
   },
 
   {
     slug: "site-para-clinicas-em-curitiba",
     title: "Site para clínicas em Curitiba: especialidades, equipe e agendamento",
     description:
-      "Site para clínicas em Curitiba por R$ 1.680, com 60 meses de hospedagem, páginas por especialidade e divulgação a partir de R$ 220/mês.",
+      "Site para clínicas em Curitiba por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix com desconto; 60 meses de hospedagem KingHost pagos, páginas por especialidade e divulgação a partir de R$ 220/mês.",
     intro:
       "Quem procura uma clínica em Curitiba quer confirmar especialidade, profissional responsável, bairro de atendimento, convênios aceitos e como agendar, antes de mandar mensagem. A GF10 cria sites para clínicas, consultórios e profissionais de saúde com essas respostas organizadas por especialidade e por localidade, contato pelo WhatsApp com contexto e conteúdo escrito com responsabilidade: identificação clara dos profissionais e dos registros, sem promessa de resultado e sem sensacionalismo.",
     related: "sites-e-landing-pages",
@@ -204,7 +204,7 @@ export const startingGuides: Editorial[] = [
       },
       {
         title: "Quanto custa: valor publicado e escopo claro",
-        text: "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua, com novas páginas por especialidade e por bairro e artigos que respondem às dúvidas dos pacientes, parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Sistemas de agendamento online, área do paciente e integrações com prontuário são avaliados por escopo, porque mudam o tamanho do projeto. No mercado, propostas para clínicas variam muito conforme páginas, conteúdo e integrações; compare sempre a entrega item a item, quem produz os textos, quem fica com domínio e acessos e o que é cobrado todo mês.",
+        text: "O site profissional custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação contínua, com novas páginas por especialidade e por bairro e artigos que respondem às dúvidas dos pacientes, parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Sistemas de agendamento online, área do paciente e integrações com prontuário são avaliados por escopo, porque mudam o tamanho do projeto. No mercado, propostas para clínicas variam muito conforme páginas, conteúdo e integrações; compare sempre a entrega item a item, quem produz os textos, quem fica com domínio e acessos e o que é cobrado todo mês.",
       },
       {
         title: "Especialidade e bairro: como o paciente pesquisa",
@@ -225,13 +225,13 @@ export const startingGuides: Editorial[] = [
     ],
     question: "Quanto custa um site para clínica em Curitiba?",
     answer:
-      "Na GF10, o site profissional para clínicas custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua por especialidades e bairros parte de R$ 220/mês, com mínimo de 11 localidades. Agendamento online e integrações são orçados por escopo.",
+      "Na GF10, o site profissional para clínicas custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação contínua por especialidades e bairros parte de R$ 220/mês, com mínimo de 11 localidades. Agendamento online e integrações são orçados por escopo.",
   },
   {
     slug: "criacao-de-sites-em-colombo",
     title: "Criação de sites em Colombo e na Região Metropolitana de Curitiba",
     description:
-      "Criação de sites em Colombo: site profissional por R$ 1.680 com 60 meses de hospedagem e divulgação a partir de R$ 220/mês em 11 localidades.",
+      "Criação de sites em Colombo: site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix com desconto; 60 meses de hospedagem KingHost pagos e divulgação a partir de R$ 220/mês em 11 localidades.",
     intro:
       "Colombo é uma das cidades que mais crescem na Região Metropolitana de Curitiba, com comércio, serviços e indústria atendendo também Curitiba, Pinhais, Quatro Barras e Campina Grande do Sul. A GF10 cria sites profissionais para empresas de Colombo com atendimento remoto, conteúdo por serviço e por área real de atendimento e contato direto pelo WhatsApp, para quem pesquisa pelo seu serviço na cidade encontrar uma página clara, com preço quando ele existe e caminho curto para pedir orçamento.",
     related: "sites-e-landing-pages",
@@ -242,7 +242,7 @@ export const startingGuides: Editorial[] = [
       },
       {
         title: "Investimento publicado para empresas de Colombo",
-        text: "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. Para continuar aparecendo nas buscas da cidade e da região, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas localidades onde sua empresa atende. Lojas virtuais, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor. Compare propostas pelo que será entregue: páginas, textos, fotos, quem controla domínio e acessos e o que volta a ser cobrado todo mês.",
+        text: "O site profissional custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. Para continuar aparecendo nas buscas da cidade e da região, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas localidades onde sua empresa atende. Lojas virtuais, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor. Compare propostas pelo que será entregue: páginas, textos, fotos, quem controla domínio e acessos e o que volta a ser cobrado todo mês.",
       },
       {
         title: "Colombo, Curitiba e RMC: uma cobertura, várias buscas",
@@ -259,14 +259,14 @@ export const startingGuides: Editorial[] = [
     ],
     question: "Quanto custa criar um site em Colombo?",
     answer:
-      "Na GF10, o site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
+      "Na GF10, o site profissional custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
   },
 
   {
     slug: "site-para-advogados-em-curitiba",
     title: "Site para advogados em Curitiba: áreas de atuação, equipe e as regras da OAB",
     description:
-      "Site para advogados em Curitiba por R$ 1.680, com 60 meses de hospedagem, páginas por área de atuação dentro do Provimento 205/2021 e divulgação a partir de R$ 220/mês.",
+      "Site para advogados em Curitiba por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix com desconto; 60 meses de hospedagem KingHost pagos, páginas por área de atuação dentro do Provimento 205/2021 e divulgação a partir de R$ 220/mês.",
     intro:
       "Quem procura um advogado em Curitiba quer confirmar a área de atuação, quem são os profissionais, onde o escritório atende e como fazer o primeiro contato — e a publicidade da advocacia tem regras próprias. A GF10 cria sites para advogados e escritórios com conteúdo informativo dentro do Provimento 205/2021 da OAB: páginas por área de atuação, equipe identificada com nome e número de inscrição, artigos que respondem às dúvidas dos clientes e contato direto, sem promessa de resultado, sem citar honorários e sem linguagem de venda proibida.",
     related: "sites-e-landing-pages",
@@ -281,7 +281,7 @@ export const startingGuides: Editorial[] = [
       },
       {
         title: "Quanto custa o site do escritório: valor publicado e escopo claro",
-        text: "O site profissional da GF10 custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão — este é o preço do serviço de criação, publicado aqui porque quem vende o site é a GF10, não o escritório. A divulgação contínua, com artigos informativos por área de atuação e páginas pelas localidades de atendimento, parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Áreas restritas, sistemas de acompanhamento processual e integrações são avaliados por escopo. No mercado, propostas para advocacia variam conforme páginas, conteúdo e velocidade de entrega; compare sempre a entrega item a item, quem escreve os textos dentro das normas da OAB, quem fica com domínio e acessos e o que é cobrado todo mês.",
+        text: "O site profissional da GF10 custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos — este é o preço do serviço de criação, publicado aqui porque quem vende o site é a GF10, não o escritório. A divulgação contínua, com artigos informativos por área de atuação e páginas pelas localidades de atendimento, parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Áreas restritas, sistemas de acompanhamento processual e integrações são avaliados por escopo. No mercado, propostas para advocacia variam conforme páginas, conteúdo e velocidade de entrega; compare sempre a entrega item a item, quem escreve os textos dentro das normas da OAB, quem fica com domínio e acessos e o que é cobrado todo mês.",
       },
       {
         title: "Área de atuação e bairro: como o cliente pesquisa",
@@ -302,13 +302,13 @@ export const startingGuides: Editorial[] = [
     ],
     question: "Quanto custa um site para advogado ou escritório em Curitiba?",
     answer:
-      "Na GF10, o site profissional para advogados custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua com artigos informativos por área de atuação parte de R$ 220/mês, com mínimo de 11 localidades. O site do escritório segue o Provimento 205/2021 da OAB: sem honorários, sem promessa de resultado e com a equipe identificada pela inscrição na OAB.",
+      "Na GF10, o site profissional para advogados custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação contínua com artigos informativos por área de atuação parte de R$ 220/mês, com mínimo de 11 localidades. O site do escritório segue o Provimento 205/2021 da OAB: sem honorários, sem promessa de resultado e com a equipe identificada pela inscrição na OAB.",
   },
   {
     slug: "criacao-de-sites-em-pinhais",
     title: "Criação de sites em Pinhais e na Região Metropolitana de Curitiba",
     description:
-      "Criação de sites em Pinhais: site profissional por R$ 1.680 com 60 meses de hospedagem e divulgação a partir de R$ 220/mês em 11 localidades.",
+      "Criação de sites em Pinhais: site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix com desconto; 60 meses de hospedagem KingHost pagos e divulgação a partir de R$ 220/mês em 11 localidades.",
     intro:
       "Pinhais é uma das cidades mais dinâmicas da Região Metropolitana de Curitiba, com comércio forte, polos industriais e serviços que atendem também Curitiba, Colombo, São José dos Pinhais, Quatro Barras e Piraquara. A GF10 cria sites profissionais para empresas de Pinhais com atendimento remoto, conteúdo por serviço e por área real de atendimento e contato direto pelo WhatsApp, para quem pesquisa pelo seu serviço na cidade encontrar uma página clara, com preço quando ele existe e caminho curto para pedir orçamento.",
     related: "sites-e-landing-pages",
@@ -319,7 +319,7 @@ export const startingGuides: Editorial[] = [
       },
       {
         title: "Investimento publicado para empresas de Pinhais",
-        text: "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. Para continuar aparecendo nas buscas da cidade e da região, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas localidades onde sua empresa atende. Lojas virtuais, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor. Em Pinhais, as agências locais encontradas nas buscas trabalham principalmente com tráfego pago e redes sociais, sem preço de site publicado; compare propostas pelo que será entregue: páginas, textos, fotos, quem controla domínio e acessos e o que volta a ser cobrado todo mês.",
+        text: "O site profissional custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. Para continuar aparecendo nas buscas da cidade e da região, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas localidades onde sua empresa atende. Lojas virtuais, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor. Em Pinhais, as agências locais encontradas nas buscas trabalham principalmente com tráfego pago e redes sociais, sem preço de site publicado; compare propostas pelo que será entregue: páginas, textos, fotos, quem controla domínio e acessos e o que volta a ser cobrado todo mês.",
       },
       {
         title: "Pinhais, Curitiba e RMC: uma cobertura, várias buscas",
@@ -336,14 +336,14 @@ export const startingGuides: Editorial[] = [
     ],
     question: "Quanto custa criar um site em Pinhais?",
     answer:
-      "Na GF10, o site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
+      "Na GF10, o site profissional custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
   },
 
   {
     slug: "site-para-oficinas-mecanicas-em-curitiba",
     title: "Site para oficinas mecânicas e auto centers em Curitiba: serviços, marcas e orçamento pelo WhatsApp",
     description:
-      "Site para oficinas mecânicas em Curitiba por R$ 1.680, com 60 meses de hospedagem, páginas por serviço, marcas atendidas e divulgação a partir de R$ 220/mês.",
+      "Site para oficinas mecânicas em Curitiba por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix com desconto; 60 meses de hospedagem KingHost pagos, páginas por serviço, marcas atendidas e divulgação a partir de R$ 220/mês.",
     intro:
       "Quem está com o carro parado não pesquisa com calma: procura a oficina pelo serviço — troca de óleo, freio, suspensão, injeção eletrônica, revisão — mais o bairro, e chama a primeira que responde com clareza. A GF10 cria sites para oficinas mecânicas e auto centers em Curitiba com uma página para cada serviço real, as marcas e modelos que a oficina atende, endereço, horários, se faz busca e entrega, e o botão de WhatsApp já pedindo modelo, ano e sintoma do carro. É a estrutura que transforma a busca de emergência em orçamento com contexto, em vez de ligação genérica.",
     related: "sites-e-landing-pages",
@@ -358,7 +358,7 @@ export const startingGuides: Editorial[] = [
       },
       {
         title: "Quanto custa o site da oficina: valor publicado e escopo claro",
-        text: "O site profissional da GF10 custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua, com páginas por serviço e artigos que respondem às buscas dos motoristas, parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Sistemas de ordem de serviço, controle de peças e loja virtual de autopeças são avaliados por escopo, porque não fazem parte do site institucional. No mercado, há desenvolvedores cobrando valores maiores só pelo site, com hospedagem e domínio pagos à parte pelo dono da oficina; compare sempre a entrega item a item: páginas, textos, fotos, quem fica com domínio e acessos e o que é cobrado todo mês.",
+        text: "O site profissional da GF10 custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação contínua, com páginas por serviço e artigos que respondem às buscas dos motoristas, parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Sistemas de ordem de serviço, controle de peças e loja virtual de autopeças são avaliados por escopo, porque não fazem parte do site institucional. No mercado, há desenvolvedores cobrando valores maiores só pelo site, com hospedagem e domínio pagos à parte pelo dono da oficina; compare sempre a entrega item a item: páginas, textos, fotos, quem fica com domínio e acessos e o que é cobrado todo mês.",
       },
       {
         title: "Agências de nicho automotivo x site próprio com divulgação contínua",
@@ -379,13 +379,13 @@ export const startingGuides: Editorial[] = [
     ],
     question: "Quanto custa um site para oficina mecânica ou auto center em Curitiba?",
     answer:
-      "Na GF10, o site profissional para oficinas custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua com páginas por serviço e por bairro parte de R$ 220/mês, com mínimo de 11 localidades. Sistemas de ordem de serviço e loja de peças são avaliados por escopo.",
+      "Na GF10, o site profissional para oficinas custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação contínua com páginas por serviço e por bairro parte de R$ 220/mês, com mínimo de 11 localidades. Sistemas de ordem de serviço e loja de peças são avaliados por escopo.",
   },
   {
     slug: "criacao-de-sites-em-araucaria",
     title: "Criação de sites em Araucária e na Região Metropolitana de Curitiba",
     description:
-      "Criação de sites em Araucária: site profissional por R$ 1.680 com 60 meses de hospedagem e divulgação a partir de R$ 220/mês em 11 localidades.",
+      "Criação de sites em Araucária: site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix com desconto; 60 meses de hospedagem KingHost pagos e divulgação a partir de R$ 220/mês em 11 localidades.",
     intro:
       "Araucária é um dos polos industriais do Paraná, com a refinaria na Rodovia do Xisto, indústrias, prestadores de serviço para essas indústrias e um comércio que atende a cidade inteira e a vizinha Curitiba. A GF10 cria sites profissionais para empresas de Araucária com atendimento remoto, conteúdo por serviço e por área real de atendimento e contato direto pelo WhatsApp, para quem pesquisa pelo seu serviço na cidade encontrar uma página clara, com preço quando ele existe e caminho curto para pedir orçamento.",
     related: "sites-e-landing-pages",
@@ -396,7 +396,7 @@ export const startingGuides: Editorial[] = [
       },
       {
         title: "Investimento publicado para empresas de Araucária",
-        text: "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. Para continuar aparecendo nas buscas da cidade e da região, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas localidades onde sua empresa atende. Lojas virtuais, catálogos técnicos, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor. Em Araucária, as agências encontradas nas buscas trabalham principalmente com anúncios, redes sociais e pacotes mensais sem preço de site publicado; compare propostas pelo que será entregue: páginas, textos, fotos, quem controla domínio e acessos e o que volta a ser cobrado todo mês.",
+        text: "O site profissional custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. Para continuar aparecendo nas buscas da cidade e da região, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas localidades onde sua empresa atende. Lojas virtuais, catálogos técnicos, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor. Em Araucária, as agências encontradas nas buscas trabalham principalmente com anúncios, redes sociais e pacotes mensais sem preço de site publicado; compare propostas pelo que será entregue: páginas, textos, fotos, quem controla domínio e acessos e o que volta a ser cobrado todo mês.",
       },
       {
         title: "Araucária, Curitiba e RMC: uma cobertura, várias buscas",
@@ -417,14 +417,14 @@ export const startingGuides: Editorial[] = [
     ],
     question: "Quanto custa criar um site em Araucária?",
     answer:
-      "Na GF10, o site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
+      "Na GF10, o site profissional custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
   },
 
   {
     slug: "site-para-restaurantes-em-curitiba",
     title: "Site para restaurantes em Curitiba: cardápio, reservas e pedidos pelo WhatsApp",
     description:
-      "Site para restaurantes em Curitiba por R$ 1.680, com 60 meses de hospedagem, cardápio digital, reservas e divulgação a partir de R$ 220/mês.",
+      "Site para restaurantes em Curitiba por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix com desconto; 60 meses de hospedagem KingHost pagos, cardápio digital, reservas e divulgação a partir de R$ 220/mês.",
     intro:
       "Quem escolhe onde almoçar ou jantar em Curitiba pesquisa pelo tipo de cozinha mais o bairro — italiano no Batel, japonês no Água Verde, churrascaria no Santa Felicidade — confere fotos, cardápio e avaliações e decide em minutos, quase sempre pelo celular. A GF10 cria sites para restaurantes, bares e lanchonetes em Curitiba com cardápio digital atualizável, fotos reais dos pratos e do salão, página para reservas e eventos, endereço com mapa, horários e o botão de WhatsApp já pedindo data, horário e número de pessoas. É a estrutura que transforma a busca com fome em reserva e pedido, em vez de visita perdida para o concorrente da mesma rua.",
     related: "sites-e-landing-pages",
@@ -443,7 +443,7 @@ export const startingGuides: Editorial[] = [
       },
       {
         title: "Quanto custa o site do restaurante: valor publicado e escopo claro",
-        text: "O site profissional da GF10 custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua, com páginas por ocasião e artigos que respondem às buscas de quem procura onde comer, parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Cardápio digital está dentro do escopo do site; sistemas de delivery próprio, comandas e gestão de salão são avaliados por escopo, porque não fazem parte do site institucional. No mercado de Curitiba há quem cobre o site em pacotes mensais com hospedagem e domínio pagos à parte pelo restaurante; compare sempre a entrega item a item: páginas, cardápio, fotos, quem fica com domínio e acessos e o que é cobrado todo mês.",
+        text: "O site profissional da GF10 custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação contínua, com páginas por ocasião e artigos que respondem às buscas de quem procura onde comer, parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Cardápio digital está dentro do escopo do site; sistemas de delivery próprio, comandas e gestão de salão são avaliados por escopo, porque não fazem parte do site institucional. No mercado de Curitiba há quem cobre o site em pacotes mensais com hospedagem e domínio pagos à parte pelo restaurante; compare sempre a entrega item a item: páginas, cardápio, fotos, quem fica com domínio e acessos e o que é cobrado todo mês.",
       },
       {
         title: "Cardápio digital avulso x site próprio com divulgação contínua",
@@ -464,13 +464,13 @@ export const startingGuides: Editorial[] = [
     ],
     question: "Quanto custa um site para restaurante em Curitiba?",
     answer:
-      "Na GF10, o site profissional para restaurantes custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua com páginas por cozinha, ocasião e bairro parte de R$ 220/mês, com mínimo de 11 localidades. Sistemas de delivery próprio e gestão de salão são avaliados por escopo.",
+      "Na GF10, o site profissional para restaurantes custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação contínua com páginas por cozinha, ocasião e bairro parte de R$ 220/mês, com mínimo de 11 localidades. Sistemas de delivery próprio e gestão de salão são avaliados por escopo.",
   },
   {
     slug: "criacao-de-sites-em-fazenda-rio-grande",
     title: "Criação de sites em Fazenda Rio Grande e na Região Metropolitana de Curitiba",
     description:
-      "Criação de sites em Fazenda Rio Grande: site profissional por R$ 1.680 com 60 meses de hospedagem e divulgação a partir de R$ 220/mês em 11 localidades.",
+      "Criação de sites em Fazenda Rio Grande: site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix com desconto; 60 meses de hospedagem KingHost pagos e divulgação a partir de R$ 220/mês em 11 localidades.",
     intro:
       "Fazenda Rio Grande é uma das cidades que mais crescem na Região Metropolitana de Curitiba, com comércio forte ao longo da BR-116, indústrias, prestadores de serviço e milhares de moradores que trabalham na capital e consomem na própria cidade. A GF10 cria sites profissionais para empresas de Fazenda Rio Grande com atendimento remoto, conteúdo por serviço e por área real de atendimento e contato direto pelo WhatsApp, para quem pesquisa pelo seu serviço na cidade encontrar uma página clara, com preço quando ele existe e caminho curto para pedir orçamento.",
     related: "sites-e-landing-pages",
@@ -481,7 +481,7 @@ export const startingGuides: Editorial[] = [
       },
       {
         title: "Investimento publicado para empresas de Fazenda Rio Grande",
-        text: "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. Para continuar aparecendo nas buscas da cidade e da região, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas localidades onde sua empresa atende. Lojas virtuais, catálogos, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor. Nas buscas da cidade, predominam agências de fora e pacotes mensais sem preço de site publicado; compare propostas pelo que será entregue: páginas, textos, fotos, quem controla domínio e acessos e o que volta a ser cobrado todo mês.",
+        text: "O site profissional custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. Para continuar aparecendo nas buscas da cidade e da região, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas localidades onde sua empresa atende. Lojas virtuais, catálogos, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor. Nas buscas da cidade, predominam agências de fora e pacotes mensais sem preço de site publicado; compare propostas pelo que será entregue: páginas, textos, fotos, quem controla domínio e acessos e o que volta a ser cobrado todo mês.",
       },
       {
         title: "Fazenda Rio Grande, Curitiba e RMC: uma cobertura, várias buscas",
@@ -502,14 +502,14 @@ export const startingGuides: Editorial[] = [
     ],
     question: "Quanto custa criar um site em Fazenda Rio Grande?",
     answer:
-      "Na GF10, o site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
+      "Na GF10, o site profissional custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
   },
 
   {
     slug: "site-para-pet-shops-em-curitiba",
     title: "Site para pet shops em Curitiba: banho e tosa, catálogo e agendamento pelo WhatsApp",
     description:
-      "Site para pet shops em Curitiba por R$ 1.680, com 60 meses de hospedagem, catálogo, agendamento de banho e tosa e divulgação a partir de R$ 220/mês.",
+      "Site para pet shops em Curitiba por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix com desconto; 60 meses de hospedagem KingHost pagos, catálogo, agendamento de banho e tosa e divulgação a partir de R$ 220/mês.",
     intro:
       "Quem tem cachorro ou gato em Curitiba pesquisa pelo serviço mais o bairro — banho e tosa no Boqueirão, pet shop no Água Verde, clínica veterinária no Portão — confere serviços, preços de banho, avaliações e agenda em minutos, quase sempre pelo celular. A GF10 cria sites para pet shops, banho e tosa e clínicas veterinárias de bairro em Curitiba com catálogo de produtos e serviços, página de agendamento de banho e tosa pelo WhatsApp, planos e pacotes explicados, endereço com mapa, horários e o botão de contato já pedindo nome do pet, raça, porte e serviço desejado. É a estrutura que transforma a busca do tutor em agendamento e compra, em vez de visita perdida para o pet shop da rua de cima.",
     related: "sites-e-landing-pages",
@@ -532,7 +532,7 @@ export const startingGuides: Editorial[] = [
       },
       {
         title: "Quanto custa o site do pet shop: valor publicado e escopo claro",
-        text: "O site profissional da GF10 custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua, com páginas por serviço e bairro e artigos que respondem às buscas dos tutores, parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Catálogo de produtos e serviços e agendamento pelo WhatsApp estão dentro do escopo do site; loja virtual completa com pagamento online, sistema de agenda com confirmação automática e gestão de prontuário veterinário são avaliados por escopo, porque não fazem parte do site institucional. Compare sempre a entrega item a item: páginas, catálogo, quem fica com domínio e acessos e o que é cobrado todo mês.",
+        text: "O site profissional da GF10 custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação contínua, com páginas por serviço e bairro e artigos que respondem às buscas dos tutores, parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Catálogo de produtos e serviços e agendamento pelo WhatsApp estão dentro do escopo do site; loja virtual completa com pagamento online, sistema de agenda com confirmação automática e gestão de prontuário veterinário são avaliados por escopo, porque não fazem parte do site institucional. Compare sempre a entrega item a item: páginas, catálogo, quem fica com domínio e acessos e o que é cobrado todo mês.",
       },
       {
         title: "Site próprio x marketplaces e plataformas de agendamento",
@@ -549,13 +549,13 @@ export const startingGuides: Editorial[] = [
     ],
     question: "Quanto custa um site para pet shop em Curitiba?",
     answer:
-      "Na GF10, o site profissional para pet shops, banho e tosa e clínicas veterinárias custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua com páginas por serviço e bairro parte de R$ 220/mês, com mínimo de 11 localidades. Loja virtual completa, sistema de agenda automática e prontuário veterinário são avaliados por escopo.",
+      "Na GF10, o site profissional para pet shops, banho e tosa e clínicas veterinárias custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação contínua com páginas por serviço e bairro parte de R$ 220/mês, com mínimo de 11 localidades. Loja virtual completa, sistema de agenda automática e prontuário veterinário são avaliados por escopo.",
   },
   {
     slug: "criacao-de-sites-em-campo-largo",
     title: "Criação de sites em Campo Largo e na Região Metropolitana de Curitiba",
     description:
-      "Criação de sites em Campo Largo: site profissional por R$ 1.680 com 60 meses de hospedagem e divulgação a partir de R$ 220/mês em 11 localidades.",
+      "Criação de sites em Campo Largo: site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix com desconto; 60 meses de hospedagem KingHost pagos e divulgação a partir de R$ 220/mês em 11 localidades.",
     intro:
       "Campo Largo é a cidade da cerâmica e da porcelana, cortada pela BR-277, com comércio forte no Centro, indústria conhecida no país inteiro e moradores que consomem na própria cidade e em Curitiba. A GF10 cria sites profissionais para empresas de Campo Largo com atendimento remoto, conteúdo por serviço e por área real de atendimento e contato direto pelo WhatsApp, para quem pesquisa pelo seu serviço na cidade encontrar uma página clara, com preço quando ele existe e caminho curto para pedir orçamento.",
     related: "sites-e-landing-pages",
@@ -566,7 +566,7 @@ export const startingGuides: Editorial[] = [
       },
       {
         title: "Investimento publicado para empresas de Campo Largo",
-        text: "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. Para continuar aparecendo nas buscas da cidade e da região, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas localidades onde sua empresa atende. Lojas virtuais, catálogos, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor. Nas buscas da cidade predominam agências de fora e pacotes mensais sem preço de site publicado; compare propostas pelo que será entregue: páginas, textos, fotos, quem controla domínio e acessos e o que volta a ser cobrado todo mês.",
+        text: "O site profissional custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. Para continuar aparecendo nas buscas da cidade e da região, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas localidades onde sua empresa atende. Lojas virtuais, catálogos, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor. Nas buscas da cidade predominam agências de fora e pacotes mensais sem preço de site publicado; compare propostas pelo que será entregue: páginas, textos, fotos, quem controla domínio e acessos e o que volta a ser cobrado todo mês.",
       },
       {
         title: "Campo Largo, Curitiba e RMC: uma cobertura, várias buscas",
@@ -587,14 +587,14 @@ export const startingGuides: Editorial[] = [
     ],
     question: "Quanto custa criar um site em Campo Largo?",
     answer:
-      "Na GF10, o site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
+      "Na GF10, o site profissional custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
   },
 
   {
     slug: "site-para-saloes-de-beleza-em-curitiba",
     title: "Site para salões de beleza em Curitiba: catálogo de serviços, fotos e agendamento pelo WhatsApp",
     description:
-      "Site para salões de beleza e barbearias em Curitiba por R$ 1.680, com 60 meses de hospedagem, catálogo de serviços e divulgação a partir de R$ 220/mês.",
+      "Site para salões de beleza e barbearias em Curitiba por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix com desconto; 60 meses de hospedagem KingHost pagos, catálogo de serviços e divulgação a partir de R$ 220/mês.",
     intro:
       "Quem procura um salão em Curitiba pesquisa pelo serviço mais o bairro — corte e escova no Batel, mechas no Água Verde, unha em gel no Portão, barbearia no Centro — confere fotos de trabalhos reais, depoimentos, endereço no mapa e agenda em minutos, quase sempre pelo celular. Levantamento recente de uma agência local sobre os salões mais bem colocados no Google em Curitiba mostrou que a maioria nem site próprio tem: leva a cliente ao Instagram ou a uma página de links. A GF10 cria sites para salões de beleza, barbearias e espaços de beleza de Curitiba com catálogo de serviços de cabelo, unhas e maquiagem, fotos, depoimentos, endereço com mapa e o botão de agendamento pelo WhatsApp já pedindo serviço, profissional e dia de preferência. É a estrutura que transforma a busca da cliente em horário marcado, em vez de visita perdida para o salão da rua de cima.",
     related: "sites-e-landing-pages",
@@ -617,7 +617,7 @@ export const startingGuides: Editorial[] = [
       },
       {
         title: "Quanto custa o site do salão: valor publicado e escopo claro",
-        text: "O site profissional da GF10 custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua, com páginas por serviço e bairro e artigos que respondem às buscas das clientes, parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Catálogo de serviços, fotos, depoimentos e agendamento pelo WhatsApp estão dentro do escopo do site; sistema de agenda online com confirmação automática, venda de pacotes e produtos com pagamento online e controle de comissões da equipe são avaliados por escopo, porque não fazem parte do site institucional. Compare sempre a entrega item a item: páginas, catálogo, quem fica com domínio e acessos e o que é cobrado todo mês.",
+        text: "O site profissional da GF10 custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação contínua, com páginas por serviço e bairro e artigos que respondem às buscas das clientes, parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Catálogo de serviços, fotos, depoimentos e agendamento pelo WhatsApp estão dentro do escopo do site; sistema de agenda online com confirmação automática, venda de pacotes e produtos com pagamento online e controle de comissões da equipe são avaliados por escopo, porque não fazem parte do site institucional. Compare sempre a entrega item a item: páginas, catálogo, quem fica com domínio e acessos e o que é cobrado todo mês.",
       },
       {
         title: "Site próprio x plataformas de agendamento e páginas de links",
@@ -634,13 +634,13 @@ export const startingGuides: Editorial[] = [
     ],
     question: "Quanto custa um site para salão de beleza em Curitiba?",
     answer:
-      "Na GF10, o site profissional para salões de beleza, barbearias e espaços de beleza custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua com páginas por serviço e bairro parte de R$ 220/mês, com mínimo de 11 localidades. Sistema de agenda online automática, venda online de pacotes e controle de comissões são avaliados por escopo.",
+      "Na GF10, o site profissional para salões de beleza, barbearias e espaços de beleza custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação contínua com páginas por serviço e bairro parte de R$ 220/mês, com mínimo de 11 localidades. Sistema de agenda online automática, venda online de pacotes e controle de comissões são avaliados por escopo.",
   },
   {
     slug: "criacao-de-sites-em-almirante-tamandare",
     title: "Criação de sites em Almirante Tamandaré e na Região Metropolitana de Curitiba",
     description:
-      "Criação de sites em Almirante Tamandaré: site profissional por R$ 1.680 com 60 meses de hospedagem e divulgação a partir de R$ 220/mês em 11 localidades.",
+      "Criação de sites em Almirante Tamandaré: site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix com desconto; 60 meses de hospedagem KingHost pagos e divulgação a partir de R$ 220/mês em 11 localidades.",
     intro:
       "Almirante Tamandaré é a cidade das águas minerais da Região Metropolitana, ligada a Curitiba pela Rodovia dos Minérios (PR-092), com cerca de 120 mil moradores, comércio forte no Centro e muita gente que mora na cidade e trabalha na capital. A GF10 cria sites profissionais para empresas de Almirante Tamandaré com atendimento remoto, conteúdo por serviço e por área real de atendimento e contato direto pelo WhatsApp, para quem pesquisa pelo seu serviço na cidade encontrar uma página clara, com preço quando ele existe e caminho curto para pedir orçamento.",
     related: "sites-e-landing-pages",
@@ -651,7 +651,7 @@ export const startingGuides: Editorial[] = [
       },
       {
         title: "Investimento publicado para empresas de Almirante Tamandaré",
-        text: "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. Para continuar aparecendo nas buscas da cidade e da região, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas localidades onde sua empresa atende. Lojas virtuais, catálogos, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor. Nas buscas da cidade predominam agências locais de marketing e tráfego sem preço de site publicado e agências de Curitiba que atendem a região; compare propostas pelo que será entregue: páginas, textos, fotos, quem controla domínio e acessos e o que volta a ser cobrado todo mês.",
+        text: "O site profissional custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. Para continuar aparecendo nas buscas da cidade e da região, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas localidades onde sua empresa atende. Lojas virtuais, catálogos, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor. Nas buscas da cidade predominam agências locais de marketing e tráfego sem preço de site publicado e agências de Curitiba que atendem a região; compare propostas pelo que será entregue: páginas, textos, fotos, quem controla domínio e acessos e o que volta a ser cobrado todo mês.",
       },
       {
         title: "Almirante Tamandaré, Curitiba e RMC: uma cobertura, várias buscas",
@@ -672,7 +672,7 @@ export const startingGuides: Editorial[] = [
     ],
     question: "Quanto custa criar um site em Almirante Tamandaré?",
     answer:
-      "Na GF10, o site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
+      "Na GF10, o site profissional custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
   },
 
 ];

@@ -83,7 +83,7 @@ const stories: Record<
     steps: [
       [
         "Site profissional",
-        "Criação por R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+        "Criação por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos.",
       ],
       [
         "Divulgação contínua",
@@ -105,7 +105,7 @@ const stories: Record<
       ],
       [
         "Investimento claro",
-        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+        "Site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos.",
       ],
       [
         "Pedido pelo WhatsApp",
@@ -123,7 +123,7 @@ const stories: Record<
       ],
       [
         "Investimento claro",
-        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+        "Site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos.",
       ],
       [
         "Agendamento com contexto",
@@ -141,7 +141,7 @@ const stories: Record<
       ],
       [
         "Investimento claro",
-        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+        "Site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos.",
       ],
       [
         "Pedido pelo WhatsApp",
@@ -159,7 +159,7 @@ const stories: Record<
       ],
       [
         "Investimento claro",
-        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+        "Site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos.",
       ],
       [
         "Consulta com contexto",
@@ -177,7 +177,7 @@ const stories: Record<
       ],
       [
         "Investimento claro",
-        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+        "Site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos.",
       ],
       [
         "Pedido pelo WhatsApp",
@@ -195,7 +195,7 @@ const stories: Record<
       ],
       [
         "Investimento claro",
-        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+        "Site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos.",
       ],
       [
         "Orçamento com contexto",
@@ -213,7 +213,7 @@ const stories: Record<
       ],
       [
         "Investimento claro",
-        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+        "Site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos.",
       ],
       [
         "Pedido pelo WhatsApp",
@@ -231,7 +231,7 @@ const stories: Record<
       ],
       [
         "Investimento claro",
-        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+        "Site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos.",
       ],
       [
         "Reserva com contexto",
@@ -249,7 +249,7 @@ const stories: Record<
       ],
       [
         "Investimento claro",
-        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+        "Site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos.",
       ],
       [
         "Pedido pelo WhatsApp",
@@ -267,7 +267,7 @@ const stories: Record<
       ],
       [
         "Investimento claro",
-        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+        "Site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos.",
       ],
       [
         "Serviço + bairro",
@@ -285,7 +285,7 @@ const stories: Record<
       ],
       [
         "Investimento claro",
-        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+        "Site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos.",
       ],
       [
         "Pedido pelo WhatsApp",
@@ -303,7 +303,7 @@ const stories: Record<
       ],
       [
         "Investimento claro",
-        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+        "Site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos.",
       ],
       [
         "Serviço + bairro",
@@ -321,7 +321,7 @@ const stories: Record<
       ],
       [
         "Investimento claro",
-        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+        "Site profissional por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos.",
       ],
       [
         "Pedido pelo WhatsApp",
