@@ -675,6 +675,91 @@ export const startingGuides: Editorial[] = [
       "Na GF10, o site profissional custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (R$ 610,00 de desconto), com 60 meses de hospedagem KingHost já pagos e inclusos. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
   },
 
+  {
+    slug: "site-para-lojas-em-curitiba",
+    title: "Site para lojas em Curitiba: catálogo de produtos, vitrine e pedidos pelo WhatsApp",
+    description:
+      "Site para lojas e comércio em Curitiba por R$ 1.680, com 60 meses de hospedagem, catálogo de produtos e divulgação a partir de R$ 220/mês.",
+    intro:
+      "Quem compra em Curitiba pesquisa pelo produto mais o bairro — loja no Centro, no Portão, no Boqueirão, no Pinheirinho — confere fotos, preço quando ele existe, endereço no mapa e chama no WhatsApp em minutos, quase sempre pelo celular. A loja que só aparece no Instagram ou numa página de links perde essa venda para o concorrente que tem vitrine própria organizada. A GF10 cria sites para lojas e comércios de Curitiba com catálogo de produtos, vitrine, fotos, depoimentos, endereço com mapa e o botão de pedidos pelo WhatsApp já pedindo produto, tamanho ou modelo e bairro de entrega ou retirada. É a estrutura que transforma a busca do cliente em pedido, em vez de visita perdida para a loja da rua de cima.",
+    related: "sites-e-landing-pages",
+    sections: [
+      {
+        title: "O que o site da loja precisa responder em segundos",
+        text: "Na primeira tela, o cliente confirma o nome da loja, o que ela vende, o bairro e o caminho para pedir. Depois vêm o catálogo de produtos organizado por categoria — com foto, descrição e, quando a loja trabalha assim, preço e condição —, as formas de pagamento, entrega ou retirada, os horários de funcionamento e onde a loja fica, com mapa. Quem procura um produto no Portão para retirar hoje decide diferente de quem compara modelos no Centro com calma: o site organiza essas respostas por produto e por necessidade, sem esconder o WhatsApp atrás de três cliques.",
+      },
+      {
+        title: "Pedidos pelo WhatsApp, sem telefone ocupado e sem mensagem solta",
+        text: "O gargalo de toda loja é o balcão atendendo telefone e WhatsApp no meio da venda presencial. No site, o botão de pedido abre a conversa já pedindo nome do cliente, produto desejado, tamanho, cor ou modelo e se é entrega ou retirada. A equipe confirma estoque e prazo sem interromper quem está na loja, e o cliente recebe a confirmação com as orientações — prazo de separação, endereço de retirada, forma de pagamento. Menos ligação perdida, menos pergunta repetida sobre o mesmo produto e menos venda que esfria porque ninguém respondeu a tempo.",
+      },
+      {
+        title: "Produto + bairro: como o cliente de Curitiba pesquisa",
+        text: "A busca raramente é pelo nome da loja: é pelo produto mais o bairro, como loja no Centro, comércio no Portão, loja de variedades no Boqueirão, presentes no Pinheirinho ou utilidades no Água Verde. Por isso a divulgação mensal mantém artigos que respondem às perguntas reais de quem compra — como escolher o modelo certo, diferença entre linhas de um mesmo produto, o que conferir antes de comprar — e reforça as páginas dos produtos e categorias de maior procura e margem da loja, bairro a bairro, sem prometer posição no Google.",
+      },
+      {
+        title: "Catálogo, fotos e depoimentos que o Google consegue ler",
+        text: "Foto no Instagram mostra o produto, mas não aparece nas buscas do Google como página de produto. No site, cada categoria e cada produto de destaque viram texto que o Google e as IAs conseguem ler, citar e recomendar: o que é, para quem serve, variações, como pedir e como retirar ou receber. As fotos reais da loja e dos produtos entram com legenda descritiva, e os depoimentos de clientes ficam organizados na página, junto do Perfil da Empresa no Google — é esse conjunto que aparece quando alguém pesquisa uma loja no bairro e compara avaliações, distância e produtos antes de chamar. A loja atualiza produtos e condições sem depender de agência, e o mesmo endereço vai para o perfil no Google, para a bio do Instagram e para o cartão da loja.",
+      },
+      {
+        title: "Quanto custa o site da loja: valor publicado e escopo claro",
+        text: "O site profissional da GF10 custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua, com páginas por produto, categoria e bairro e artigos que respondem às buscas dos clientes, parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Catálogo de produtos, vitrine, fotos, depoimentos e pedidos pelo WhatsApp estão dentro do escopo do site; loja virtual completa com pagamento online, cálculo de frete, controle de estoque integrado e emissão fiscal são avaliados por escopo, porque não fazem parte do site institucional com catálogo. Compare sempre a entrega item a item: páginas, catálogo, quem fica com domínio e acessos e o que é cobrado todo mês.",
+      },
+      {
+        title: "Site próprio x marketplaces e páginas de links",
+        text: "Marketplaces e plataformas de catálogo resolvem uma parte da venda, mas cobram taxa ou mensalidade e mantêm o cliente dentro da plataforma: é ela que aparece na busca, não a sua loja — e a sua vitrine disputa espaço com todos os concorrentes lado a lado, pelo menor preço. Páginas de links na bio têm o mesmo limite: não têm página por produto, não ranqueiam por produto e bairro e não guardam depoimento nenhum. O caminho da GF10 é outro: primeiro o ativo próprio — site completo com catálogo, fotos e preço publicado e hospedagem longa incluída — e depois a divulgação orgânica contínua por produto e bairro, que continua trabalhando sem taxa por venda. Os modelos podem coexistir; o que a loja não pode é ficar sem endereço próprio que o Google e as IAs consigam ler, citar e recomendar quando o cliente pergunta onde comprar aquele produto no bairro dele.",
+      },
+      {
+        title: "Outras pessoas pesquisaram",
+        text: "Quem procura site para lojas em Curitiba também pesquisa: quanto custa um site para loja, como aparecer no Google Maps sendo comércio, marketing para lojas e varejo, catálogo online no WhatsApp vale a pena, como divulgar produtos por bairro e site para loja de variedades, roupas, calçados e presentes. Cada busca pede uma resposta direta. É assim que estruturamos o conteúdo: uma intenção por página, informação verificável, produtos reais da loja e caminho curto até o pedido.",
+      },
+      {
+        title: "Perguntas frequentes sobre site para lojas",
+        text: "Vocês escrevem os textos da loja? Organizamos o conteúdo com você a partir dos produtos reais, das categorias da casa e das dúvidas que chegam no balcão. Consigo atualizar o catálogo sozinho? Sim: produtos, fotos e condições são feitos para a loja alterar sem depender de ninguém. O site substitui a loja virtual? Não necessariamente: ele concentra os pedidos pelo WhatsApp, sem taxa por venda nem mensalidade de plataforma, e convive com o e-commerce que a loja já usa. Loja de bairro e comércio de rua seguem a mesma estrutura? Sim: o catálogo muda para os produtos da casa — roupas, calçados, variedades, presentes, utilidades — mantendo pedidos, fotos e depoimentos. Vocês garantem clientes pelo Google? Não prometemos posição nem volume; entregamos estrutura, conteúdo e divulgação contínua para disputar as buscas de produto e bairro. Como começo? Pelo WhatsApp (41) 99272-1004, contando o que sua loja vende e onde ela fica.",
+      },
+    ],
+    question: "Quanto custa um site para loja em Curitiba?",
+    answer:
+      "Na GF10, o site profissional para lojas e comércios custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua com páginas por produto, categoria e bairro parte de R$ 220/mês, com mínimo de 11 localidades. Loja virtual completa com pagamento online, frete e estoque integrado é avaliada por escopo.",
+  },
+  {
+    slug: "criacao-de-sites-em-piraquara",
+    title: "Criação de sites em Piraquara e na Região Metropolitana de Curitiba",
+    description:
+      "Criação de sites em Piraquara: site profissional por R$ 1.680 com 60 meses de hospedagem e divulgação a partir de R$ 220/mês em 11 localidades.",
+    intro:
+      "Piraquara é a cidade dos mananciais da Região Metropolitana — as represas Piraquara I e II, na divisa com Pinhais, ajudam a abastecer de água Curitiba e a região —, com cerca de 120 mil moradores, comércio no Centro e no Guarituba e ligação direta com a capital pela PR-415, a Rodovia João Leopoldo Jacomel. A GF10 cria sites profissionais para empresas de Piraquara com atendimento remoto, conteúdo por serviço e por área real de atendimento e contato direto pelo WhatsApp, para quem pesquisa pelo seu serviço na cidade encontrar uma página clara, com preço quando ele existe e caminho curto para pedir orçamento.",
+    related: "sites-e-landing-pages",
+    sections: [
+      {
+        title: "Site para quem vende e atende em Piraquara",
+        text: "Quem procura um serviço em Piraquara quer saber se você atende no bairro dele, o que está incluído e como falar com você. O site organiza isso por serviço e por cobertura real: Centro, Guarituba, Jardim Bela Vista, Vila Juliana, Jardim Esmeralda, Planta Deodoro, São Cristóvão, Laranjeiras e demais bairros onde sua empresa realmente trabalha, sem inventar unidade onde não existe. Para o comércio do Centro, do Guarituba e da PR-415, o site apresenta produtos, horários e o caminho direto para o WhatsApp; para prestadores que atendem Piraquara, Pinhais e Curitiba, apresenta serviços, área atendida e pedido de orçamento com a clareza que o cliente exige antes de chamar.",
+      },
+      {
+        title: "Investimento publicado para empresas de Piraquara",
+        text: "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. Para continuar aparecendo nas buscas da cidade e da região, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas localidades onde sua empresa atende. Lojas virtuais, catálogos, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor. Nas buscas da cidade predominam agências locais de comunicação, design e tráfego sem preço de site publicado e agências de Curitiba que atendem a região; compare propostas pelo que será entregue: páginas, textos, fotos, quem controla domínio e acessos e o que volta a ser cobrado todo mês.",
+      },
+      {
+        title: "Piraquara, Pinhais e Curitiba: uma cobertura, várias buscas",
+        text: "Muita empresa de Piraquara atende Pinhais e a capital ao mesmo tempo — o cliente de Curitiba, de São José dos Pinhais e de Pinhais pesquisa pela cidade onde ele está, e quem mora em Piraquara e trabalha em Curitiba pesquisa dos dois lados do caminho da PR-415. O site pode ter páginas próprias para Piraquara, Pinhais, Curitiba e São José dos Pinhais, sempre com conteúdo útil e diferente para cada contexto, nunca a mesma página trocando só o nome da cidade. É esse conteúdo contínuo que ajuda o Google e as IAs a entenderem onde você atende e pelo que sua empresa deve ser lembrada.",
+      },
+      {
+        title: "Da cidade dos mananciais ao comércio que pesquisa no celular",
+        text: "Piraquara construiu nome com os mananciais — as represas Piraquara I e II protegem a água que abastece a Região Metropolitana — e hoje soma comércio, serviços e milhares de moradores que cruzam a Rodovia João Leopoldo Jacomel todos os dias. Quem compra — do morador que procura uma loja no Centro ou no Guarituba ao cliente de outra cidade pesquisando um prestador — confere tudo pelo celular antes de ligar. A empresa que só existe no Instagram e na indicação disputa esse cliente em desvantagem, porque ele não tem referência nenhuma além do Google. O site próprio, com serviços explicados, área atendida e avaliações organizadas, é o que transforma essa busca em primeiro contato com a sua empresa, e não com a do concorrente.",
+      },
+      {
+        title: "Do WhatsApp e das redes sociais para o site próprio",
+        text: "Se hoje os pedidos chegam por indicação, Instagram e WhatsApp, o site entra para organizar o que essas conversas repetem: serviços, exemplos, área atendida, horários e dúvidas frequentes. O link do site vai para o perfil social, para o Perfil da Empresa no Google e para a assinatura das mensagens, e cada página leva ao WhatsApp já dizendo qual serviço despertou interesse e em qual bairro. Você não abandona o que funciona; ganha um endereço próprio que o Google e as IAs conseguem ler, citar e recomendar.",
+      },
+      {
+        title: "Perguntas frequentes de empresas de Piraquara",
+        text: "Vocês têm escritório em Piraquara? O projeto é conduzido remotamente, com briefing, materiais e aprovações pelo WhatsApp, o que funciona igual para Piraquara e para qualquer cidade da região, sem confundir cobertura com presença física. Preciso de uma página para cada bairro? Só onde há atendimento real e conteúdo próprio; começamos pelas localidades prioritárias. O site aparece no Google? Trabalhamos estrutura, conteúdo e divulgação contínua para disputar as buscas, sem prometer posição. Como começo? Pelo WhatsApp (41) 99272-1004, contando seu serviço e as cidades que atende.",
+      },
+    ],
+    question: "Quanto custa criar um site em Piraquara?",
+    answer:
+      "Na GF10, o site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
+  },
+
 ];
 
 export const startRelatedLinks = [

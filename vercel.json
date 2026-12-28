@@ -5,6 +5,16 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/site-para-lojas-em-curitiba",
+      "destination": "/guias/site-para-lojas-em-curitiba",
+      "permanent": true
+    },
+    {
+      "source": "/criacao-de-sites-em-piraquara",
+      "destination": "/guias/criacao-de-sites-em-piraquara",
+      "permanent": true
+    },
+    {
       "source": "/site-para-saloes-de-beleza-em-curitiba",
       "destination": "/guias/site-para-saloes-de-beleza-em-curitiba",
       "permanent": true

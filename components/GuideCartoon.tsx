@@ -329,6 +329,42 @@ const stories: Record<
       ],
     ],
   },
+  "site-para-lojas-em-curitiba": {
+    asset: "site-para-lojas-curitiba",
+    alt: "Lojista mostrando o site da loja no celular para o cliente no balcão, com prateleiras de produtos ao fundo, em Curitiba. GF10, criação de sites, WhatsApp (41) 99272-1004, Curitiba – PR, atendimento remoto.",
+    steps: [
+      [
+        "Pedido sem telefone ocupado",
+        "O cliente pede pelo WhatsApp já informando produto, tamanho ou modelo e se é entrega ou retirada.",
+      ],
+      [
+        "Investimento claro",
+        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+      ],
+      [
+        "Produto + bairro",
+        "Páginas e artigos por produto, categoria e bairro fazem a loja aparecer quando o cliente pesquisa perto de casa.",
+      ],
+    ],
+  },
+  "criacao-de-sites-em-piraquara": {
+    asset: "criacao-de-sites-piraquara",
+    alt: "Comerciante em frente à loja em rua comercial de Piraquara com o celular na mão, mostrando o site da empresa. GF10, criação de sites, WhatsApp (41) 99272-1004, Curitiba – PR, atendimento remoto.",
+    steps: [
+      [
+        "Sua cidade, sua página",
+        "Conteúdo por serviço e por área real de atendimento em Piraquara e na Região Metropolitana.",
+      ],
+      [
+        "Investimento claro",
+        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+      ],
+      [
+        "Pedido pelo WhatsApp",
+        "O visitante confirma a cobertura e inicia a conversa já com o serviço e o bairro na mensagem.",
+      ],
+    ],
+  },
 };
 
 export default function GuideCartoon({ slug }: { slug: string }) {
