@@ -5,6 +5,16 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/site-para-academias-em-curitiba",
+      "destination": "/guias/site-para-academias-em-curitiba",
+      "permanent": true
+    },
+    {
+      "source": "/criacao-de-sites-em-quatro-barras",
+      "destination": "/guias/criacao-de-sites-em-quatro-barras",
+      "permanent": true
+    },
+    {
       "source": "/site-para-lojas-em-curitiba",
       "destination": "/guias/site-para-lojas-em-curitiba",
       "permanent": true

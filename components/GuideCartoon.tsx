@@ -365,6 +365,42 @@ const stories: Record<
       ],
     ],
   },
+  "site-para-academias-em-curitiba": {
+    asset: "site-para-academias-curitiba",
+    alt: "Instrutor de academia moderna em Curitiba mostrando o site da academia no tablet para uma aluna, com aparelhos de musculação ao fundo. GF10, criação de sites, WhatsApp (41) 99272-1004, Curitiba – PR, atendimento remoto.",
+    steps: [
+      [
+        "Experimental sem recepção travada",
+        "O futuro aluno agenda a aula experimental pelo WhatsApp já informando modalidade, dia e horário.",
+      ],
+      [
+        "Investimento claro",
+        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+      ],
+      [
+        "Modalidade + bairro",
+        "Páginas e artigos por modalidade e bairro fazem a academia aparecer quando o aluno pesquisa perto de casa.",
+      ],
+    ],
+  },
+  "criacao-de-sites-em-quatro-barras": {
+    asset: "criacao-de-sites-quatro-barras",
+    alt: "Comerciante em frente à loja em rua comercial de Quatro Barras com o celular na mão, mostrando o site da empresa. GF10, criação de sites, WhatsApp (41) 99272-1004, Curitiba – PR, atendimento remoto.",
+    steps: [
+      [
+        "Sua cidade, sua página",
+        "Conteúdo por serviço e por área real de atendimento em Quatro Barras e na Região Metropolitana.",
+      ],
+      [
+        "Investimento claro",
+        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+      ],
+      [
+        "Pedido pelo WhatsApp",
+        "O visitante confirma a cobertura e inicia a conversa já com o serviço e o bairro na mensagem.",
+      ],
+    ],
+  },
 };
 
 export default function GuideCartoon({ slug }: { slug: string }) {

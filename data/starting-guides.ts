@@ -760,6 +760,91 @@ export const startingGuides: Editorial[] = [
       "Na GF10, o site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
   },
 
+  {
+    slug: "site-para-academias-em-curitiba",
+    title: "Site para academias em Curitiba: planos, grade de aulas e aula experimental pelo WhatsApp",
+    description:
+      "Site para academias e estúdios fitness em Curitiba por R$ 1.680, com 60 meses de hospedagem, planos, grade de aulas e divulgação a partir de R$ 220/mês.",
+    intro:
+      "Quem procura academia em Curitiba pesquisa pela modalidade mais o bairro — musculação no Água Verde, funcional no Batel, pilates no Portão, cross training no Boqueirão — compara planos, grade de horários, fotos da estrutura e chama no WhatsApp para agendar uma aula experimental, quase sempre pelo celular, antes de visitar qualquer unidade. A academia que só aparece no Instagram ou num aplicativo de benefícios perde esse aluno para o concorrente que tem página própria organizada. A GF10 cria sites para academias, boxes e estúdios fitness de Curitiba com planos, modalidades, grade de aulas, fotos reais da estrutura, depoimentos e o botão de aula experimental pelo WhatsApp já pedindo modalidade, dia, horário e bairro. É a estrutura que transforma a busca do futuro aluno em visita marcada, em vez de matrícula fechada na academia da rua de cima.",
+    related: "sites-e-landing-pages",
+    sections: [
+      {
+        title: "O que o site da academia precisa responder em segundos",
+        text: "Na primeira tela, o futuro aluno confirma o nome da academia, as modalidades, o bairro e o caminho para experimentar. Depois vêm os planos com o que cada um inclui, a grade de aulas por dia e horário, as modalidades explicadas uma a uma — musculação, funcional, lutas, coletivas, pilates —, as fotos reais da estrutura e dos equipamentos, os professores, o endereço com mapa e os horários de funcionamento. Quem procura uma aula às 6h antes do trabalho decide diferente de quem compara planos anuais com calma no fim de semana: o site organiza essas respostas por modalidade e por objetivo, sem esconder o WhatsApp atrás de três cliques.",
+      },
+      {
+        title: "Aula experimental pelo WhatsApp, sem recepção sobrecarregada",
+        text: "O gargalo de toda academia é a recepção atendendo telefone e WhatsApp no meio do horário de pico. No site, o botão de aula experimental abre a conversa já pedindo nome do interessado, modalidade desejada, dia e horário pretendidos e se ele já treina ou está começando. A equipe confirma a vaga e envia as orientações — o que trazer, onde estacionar, quanto tempo dura a aula — sem interromper quem está na catraca, e o interessado recebe a confirmação na hora. Menos mensagem solta perguntando preço, menos experimental marcada e esquecida e menos aluno que desiste porque ninguém respondeu a tempo.",
+      },
+      {
+        title: "Modalidade + bairro: como o futuro aluno de Curitiba pesquisa",
+        text: "A busca raramente é pelo nome da academia: é pela modalidade mais o bairro, como academia no Água Verde, estúdio de pilates no Batel, box no Boqueirão, funcional no Pinheirinho ou academia com natação no Portão. Levantamentos de agências locais sobre o Google Maps de Curitiba mostram que boa parte das academias bem avaliadas da cidade nem site próprio tem — quem tem, disputa essa busca com página que o Google consegue ler. Por isso a divulgação mensal mantém artigos que respondem às perguntas reais de quem vai começar a treinar — como escolher uma academia, diferença entre planos mensal e anual, o que conferir numa aula experimental — e reforça as páginas das modalidades de maior procura e margem da academia, bairro a bairro, sem prometer posição no Google.",
+      },
+      {
+        title: "Planos, grade e fotos que o Google e as IAs conseguem ler",
+        text: "Foto no Instagram mostra a estrutura, mas não aparece nas buscas do Google como página de plano ou modalidade. No site, cada modalidade e cada plano viram texto que o Google e as IAs conseguem ler, citar e recomendar: o que é, para quem serve, horários, o que está incluído e como agendar a experimental. A grade de aulas fica atualizável pela própria academia, as fotos reais da estrutura e dos professores entram com legenda descritiva e os depoimentos de alunos ficam organizados na página, junto do Perfil da Empresa no Google — é esse conjunto que aparece quando alguém pesquisa uma academia no bairro e compara avaliações, distância, planos e horários antes de chamar. O mesmo endereço do site vai para o perfil no Google, para a bio do Instagram e para a recepção.",
+      },
+      {
+        title: "Quanto custa o site da academia: valor publicado e escopo claro",
+        text: "O site profissional da GF10 custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua, com páginas por modalidade e bairro e artigos que respondem às buscas dos futuros alunos, parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Planos, grade de aulas, modalidades, fotos, depoimentos e agendamento de aula experimental pelo WhatsApp estão dentro do escopo do site; sistema de gestão de academia, controle de acesso por catraca, aplicativo de treino e venda de planos com pagamento online recorrente são avaliados por escopo, porque não fazem parte do site institucional. No mercado, há modelos prontos para academia publicados de R$ 497 a R$ 2.997 com mensalidade de manutenção à parte e pacotes de marketing para academias a partir de R$ 1.500/mês sem site avulso — compare sempre a entrega item a item: páginas, quem fica com domínio e acessos e o que é cobrado todo mês.",
+      },
+      {
+        title: "Site próprio x aplicativos de benefícios e plataformas de gestão",
+        text: "Aplicativos de benefícios corporativos trazem fluxo, mas mantêm o aluno dentro da plataforma: é ela que aparece na busca, a sua academia disputa espaço lado a lado com todas as outras pelo menor preço, e o aluno que entra pela plataforma não vira contato seu. Plataformas de gestão resolvem catraca, treino e cobrança, mas não foram feitas para ranquear por modalidade e bairro nem para guardar o depoimento que convence o próximo aluno. O caminho da GF10 é outro: primeiro o ativo próprio — site completo com planos, grade e preço publicado e hospedagem longa incluída — e depois a divulgação orgânica contínua por modalidade e bairro, que continua trabalhando sem taxa por aluno. Os modelos podem coexistir; o que a academia não pode é ficar sem endereço próprio que o Google e as IAs consigam ler, citar e recomendar quando alguém pergunta qual academia tem a modalidade dele no bairro dele.",
+      },
+      {
+        title: "Outras pessoas pesquisaram",
+        text: "Quem procura site para academias em Curitiba também pesquisa: quanto custa um site para academia, como aparecer no Google Maps sendo academia, marketing para academias e estúdios, aula experimental pelo WhatsApp vale a pena, como divulgar modalidades por bairro e site para box de cross training, estúdio de pilates e academia de bairro. Cada busca pede uma resposta direta. É assim que estruturamos o conteúdo: uma intenção por página, informação verificável, planos e modalidades reais da academia e caminho curto até a aula experimental.",
+      },
+      {
+        title: "Perguntas frequentes sobre site para academias",
+        text: "Vocês escrevem os textos da academia? Organizamos o conteúdo com você a partir das modalidades reais, dos planos da casa e das dúvidas que chegam na recepção. Consigo atualizar planos e grade sozinho? Sim: planos, horários e fotos são feitos para a academia alterar sem depender de ninguém. O site substitui o sistema de gestão? Não: ele concentra a captação e o agendamento da experimental pelo WhatsApp, e convive com o sistema de gestão e os aplicativos de benefícios que a academia já usa. Academia de bairro e estúdio pequeno seguem a mesma estrutura? Sim: o conteúdo muda para as modalidades da casa — musculação, funcional, pilates, lutas, coletivas — mantendo planos, grade, fotos e depoimentos. Vocês garantem alunos pelo Google? Não prometemos posição nem volume; entregamos estrutura, conteúdo e divulgação contínua para disputar as buscas de modalidade e bairro. Como começo? Pelo WhatsApp (41) 99272-1004, contando suas modalidades e onde sua academia fica.",
+      },
+    ],
+    question: "Quanto custa um site para academia em Curitiba?",
+    answer:
+      "Na GF10, o site profissional para academias e estúdios fitness custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua com páginas por modalidade e bairro parte de R$ 220/mês, com mínimo de 11 localidades. Sistema de gestão, catraca, aplicativo de treino e pagamento online recorrente são avaliados por escopo.",
+  },
+  {
+    slug: "criacao-de-sites-em-quatro-barras",
+    title: "Criação de sites em Quatro Barras e na Região Metropolitana de Curitiba",
+    description:
+      "Criação de sites em Quatro Barras: site profissional por R$ 1.680 com 60 meses de hospedagem e divulgação a partir de R$ 220/mês em 11 localidades.",
+    intro:
+      "Quatro Barras é o portal da Estrada da Graciosa na Região Metropolitana de Curitiba — cidade de 24.191 moradores no Censo 2022, cortada pela BR-116, de onde sai a PR-410 rumo ao litoral pela Serra do Mar, vizinha de Piraquara, Pinhais, Colombo e Campina Grande do Sul. A GF10 cria sites profissionais para empresas de Quatro Barras com atendimento remoto, conteúdo por serviço e por área real de atendimento e contato direto pelo WhatsApp, para quem pesquisa pelo seu serviço na cidade encontrar uma página clara, com preço quando ele existe e caminho curto para pedir orçamento.",
+    related: "sites-e-landing-pages",
+    sections: [
+      {
+        title: "Site para quem vende e atende em Quatro Barras",
+        text: "Quem procura um serviço em Quatro Barras quer saber se você atende no bairro dele, o que está incluído e como falar com você. O site organiza isso por serviço e por cobertura real: Centro, Jardim Menino Deus, Borda do Campo, Jardim Patrícia, Jardim Graciosa, Santa Luzia, Itapira, Colônia Maria José, Pinheirinho e demais bairros e localidades onde sua empresa realmente trabalha, sem inventar unidade onde não existe. Para o comércio do Centro, do Jardim Menino Deus e da BR-116, o site apresenta produtos, horários e o caminho direto para o WhatsApp; para prestadores que atendem Quatro Barras, Campina Grande do Sul, Pinhais e Curitiba, apresenta serviços, área atendida e pedido de orçamento com a clareza que o cliente exige antes de chamar.",
+      },
+      {
+        title: "Investimento publicado para empresas de Quatro Barras",
+        text: "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. Para continuar aparecendo nas buscas da cidade e da região, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas localidades onde sua empresa atende. Lojas virtuais, catálogos, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor. Nas buscas da cidade praticamente não há agência local com página própria de criação de sites e preço publicado — quem atende Quatro Barras são agências de Curitiba, Pinhais, Colombo e Campina Grande do Sul, em geral sem preço de site no site; compare propostas pelo que será entregue: páginas, textos, fotos, quem controla domínio e acessos e o que volta a ser cobrado todo mês.",
+      },
+      {
+        title: "Quatro Barras, Campina Grande do Sul e Curitiba: uma cobertura, várias buscas",
+        text: "Muita empresa de Quatro Barras atende Campina Grande do Sul, Pinhais e a capital ao mesmo tempo — o cliente de Curitiba, de Piraquara e de Campina Grande do Sul pesquisa pela cidade onde ele está, e quem mora em Quatro Barras e trabalha em Curitiba pesquisa dos dois lados do caminho da BR-116. O site pode ter páginas próprias para Quatro Barras, Campina Grande do Sul, Pinhais, Piraquara e Curitiba, sempre com conteúdo útil e diferente para cada contexto, nunca a mesma página trocando só o nome da cidade. É esse conteúdo contínuo que ajuda o Google e as IAs a entenderem onde você atende e pelo que sua empresa deve ser lembrada.",
+      },
+      {
+        title: "Do portal da Graciosa ao comércio que pesquisa no celular",
+        text: "Quatro Barras guarda o início da Estrada da Graciosa, a antiga rota dos tropeiros ao litoral paranaense pela Mata Atlântica da Serra do Mar, e cresceu entre a BR-116 e as áreas industriais e de serviços da Região Metropolitana. Quem compra — do morador que procura uma loja no Centro ou no Jardim Menino Deus ao cliente de outra cidade pesquisando um prestador, passando por quem cruza a cidade a caminho do litoral — confere tudo pelo celular antes de ligar. A empresa que só existe no Instagram e na indicação disputa esse cliente em desvantagem, porque ele não tem referência nenhuma além do Google. O site próprio, com serviços explicados, área atendida e avaliações organizadas, é o que transforma essa busca em primeiro contato com a sua empresa, e não com a do concorrente.",
+      },
+      {
+        title: "Do WhatsApp e das redes sociais para o site próprio",
+        text: "Se hoje os pedidos chegam por indicação, Instagram e WhatsApp, o site entra para organizar o que essas conversas repetem: serviços, exemplos, área atendida, horários e dúvidas frequentes. O link do site vai para o perfil social, para o Perfil da Empresa no Google e para a assinatura das mensagens, e cada página leva ao WhatsApp já dizendo qual serviço despertou interesse e em qual bairro. Você não abandona o que funciona; ganha um endereço próprio que o Google e as IAs conseguem ler, citar e recomendar.",
+      },
+      {
+        title: "Perguntas frequentes de empresas de Quatro Barras",
+        text: "Vocês têm escritório em Quatro Barras? O projeto é conduzido remotamente, com briefing, materiais e aprovações pelo WhatsApp, o que funciona igual para Quatro Barras e para qualquer cidade da região, sem confundir cobertura com presença física. Preciso de uma página para cada bairro? Só onde há atendimento real e conteúdo próprio; começamos pelas localidades prioritárias. O site aparece no Google? Trabalhamos estrutura, conteúdo e divulgação contínua para disputar as buscas, sem prometer posição. Como começo? Pelo WhatsApp (41) 99272-1004, contando seu serviço e as cidades que atende.",
+      },
+    ],
+    question: "Quanto custa criar um site em Quatro Barras?",
+    answer:
+      "Na GF10, o site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
+  },
+
 ];
 
 export const startRelatedLinks = [
