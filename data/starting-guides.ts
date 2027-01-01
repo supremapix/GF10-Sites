@@ -844,6 +844,90 @@ export const startingGuides: Editorial[] = [
     answer:
       "Na GF10, o site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
   },
+  {
+    slug: "site-para-imobiliarias-em-curitiba",
+    title: "Site para imobiliárias em Curitiba: catálogo de imóveis, busca por bairro e captação pelo WhatsApp",
+    description:
+      "Site para imobiliárias e corretores em Curitiba por R$ 1.680, com 60 meses de hospedagem, catálogo de imóveis, busca por bairro e divulgação a partir de R$ 220/mês.",
+    intro:
+      "Quem procura imóvel em Curitiba pesquisa pelo tipo mais o bairro — apartamento no Batel, casa no Boqueirão, sobrado no Portão, cobertura no Água Verde, terreno no Pinheirinho — compara fotos, preço, metragem e localização e chama no WhatsApp da imobiliária que responde com a página do imóvel aberta, quase sempre pelo celular. A imobiliária que só anuncia dentro dos portais disputa o mesmo cliente lado a lado com todas as outras, paga por destaque e não fica com o contato. A GF10 cria sites para imobiliárias e corretores de Curitiba com catálogo próprio de imóveis, busca por tipo, bairro e faixa de preço, página completa de cada imóvel com fotos, descrição e mapa, e o botão de WhatsApp já pedindo o código do imóvel e o que a pessoa procura. É a estrutura que transforma a busca do comprador e do locatário em conversa direta com a sua equipe, sem intermediário.",
+    related: "sites-e-landing-pages",
+    sections: [
+      {
+        title: "O que o site da imobiliária precisa responder em segundos",
+        text: "Na primeira tela, o visitante confirma o nome da imobiliária, as regiões onde ela atua e o caminho para ver os imóveis. Depois vêm a busca com filtros que funcionam de verdade — comprar ou alugar, tipo de imóvel, bairro, quartos e faixa de preço —, a página de cada imóvel com fotos grandes, preço, condomínio e IPTU quando existirem, metragem, vagas, descrição honesta e mapa da região, a página de captação para quem quer vender ou alugar o próprio imóvel, a equipe de corretores com CRECI e os bairros onde a imobiliária é forte. Quem procura um apartamento para alugar no Centro decide diferente de quem compara casas para comprar no Santa Felicidade com calma: o site organiza essas respostas por intenção, sem esconder o WhatsApp atrás de um formulário que ninguém preenche.",
+      },
+      {
+        title: "Captação pelo WhatsApp, sem lead perdido no portal",
+        text: "O gargalo de toda imobiliária é o lead que chega sem contexto: um oi solto no WhatsApp, sem saber qual imóvel a pessoa viu. No site próprio, o botão de cada imóvel abre a conversa já pedindo o código ou o endereço do anúncio, se é compra ou locação, a faixa de preço e o bairro pretendido. O corretor responde com a página do imóvel aberta, sugere alternativas parecidas do próprio catálogo e agenda a visita sem trocar dez mensagens. E o contato fica na agenda da imobiliária, não dentro da plataforma do portal: quem não fechou agora recebe os próximos lançamentos do bairro que ele escolheu.",
+      },
+      {
+        title: "Imóvel + bairro: como o comprador de Curitiba pesquisa",
+        text: "A busca raramente é pelo nome da imobiliária: é pelo tipo de imóvel mais o bairro, como apartamento no Água Verde, casa no Boqueirão, sobrado no Portão, apartamento no Batel ou terreno no Pinheirinho. Os portais dominam parte dessas buscas, mas é justamente nelas que a página própria faz diferença: o Google consegue ler o catálogo, os bairros de atuação e as avaliações da imobiliária e mostrar o site dela para quem pesquisa uma imobiliária na região, não só um anúncio isolado. Por isso a divulgação mensal mantém artigos que respondem às perguntas reais de quem vai comprar ou alugar — documentos para financiar, o que conferir numa visita, custo de condomínio e IPTU, como anunciar meu imóvel para vender — e reforça as páginas dos bairros de maior procura e margem da imobiliária, bairro a bairro, sem prometer posição no Google.",
+      },
+      {
+        title: "Catálogo, captação e avaliações que o Google e as IAs conseguem ler",
+        text: "Foto de imóvel no Instagram some no feed em dois dias; no site, cada imóvel e cada bairro viram texto que o Google e as IAs conseguem ler, citar e recomendar: tipo, preço, metragem, quartos, vagas, o que há por perto e como agendar a visita. A página de captação explica para o proprietário como a imobiliária avalia, fotografa, anuncia e acompanha a venda ou a locação do imóvel dele — é ela que disputa a busca de quem quer vender, tão valiosa quanto a de quem quer comprar. Os depoimentos de clientes e as avaliações ficam organizados na página, junto do Perfil da Empresa no Google, e o mesmo endereço do site vai para o perfil, para a bio do Instagram, para os anúncios e para a placa na fachada do imóvel.",
+      },
+      {
+        title: "Quanto custa o site da imobiliária: valor publicado e escopo claro",
+        text: "O site profissional da GF10 custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua, com páginas por tipo de imóvel e bairro e artigos que respondem às buscas de compradores, locatários e proprietários, parte de R$ 220/mês, com mínimo de 11 bairros ou regiões. Catálogo de imóveis com busca e filtros, página de cada imóvel, captação de proprietários, equipe, depoimentos e contato pelo WhatsApp estão dentro do escopo do site; integração automática com portais e sistemas de gestão imobiliária (CRM) e tour virtual 360° são avaliados por escopo, porque não fazem parte do site institucional. No mercado, os modelos variam muito: há plataformas de site imobiliário por assinatura, como a publicada a R$ 64,90/mês sem custo de desenvolvimento, em que o site existe enquanto a mensalidade é paga; agências de marketing imobiliário de Curitiba que trabalham com proposta sob consulta, sem preço de site publicado; e sites exclusivos atrelados ao sistema de gestão que a imobiliária já usa. Compare sempre a entrega item a item: quem é dono do domínio e dos acessos, o que acontece com o site se cancelar, e o que é cobrado todo mês.",
+      },
+      {
+        title: "Site próprio x portais de anúncios",
+        text: "Portal traz volume, mas mantém o cliente dentro da plataforma dele: é o portal que aparece na busca, o seu anúncio disputa espaço com o da concorrência pelo menor preço, o destaque é leiloado e o contato do interessado não vira ativo seu. O caminho da GF10 é outro: primeiro o ativo próprio — site completo com catálogo, busca por bairro, captação de proprietários e preço publicado, com hospedagem longa incluída — e depois a divulgação orgânica contínua por tipo de imóvel e bairro, que continua trabalhando sem custo por clique nem por lead. Os dois canais podem coexistir, e o anúncio do portal pode apontar para a página do imóvel no seu site; o que a imobiliária não pode é ficar sem endereço próprio que o Google e as IAs consigam ler, citar e recomendar quando alguém pergunta qual imobiliária atende bem naquele bairro.",
+      },
+      {
+        title: "Outras pessoas pesquisaram",
+        text: "Quem procura site para imobiliárias em Curitiba também pesquisa: quanto custa um site para imobiliária, como aparecer no Google sendo corretor, marketing para imobiliárias e corretores, como captar imóveis para vender, site com integração a portais vale a pena e como divulgar imóveis por bairro. Cada busca pede uma resposta direta. É assim que estruturamos o conteúdo: uma intenção por página, informação verificável, catálogo e bairros reais da imobiliária e caminho curto até a conversa com o corretor.",
+      },
+      {
+        title: "Perguntas frequentes sobre site para imobiliárias",
+        text: "Vocês cadastram os imóveis? Organizamos o catálogo com você a partir da carteira real da imobiliária, com fotos, preços e dados que a equipe já usa, e a atualização de imóveis é feita para a imobiliária alterar sem depender de ninguém. O site substitui os portais? Não: ele concentra a captação própria e a página de cada imóvel, e convive com os portais e o sistema de gestão que a imobiliária já usa; a integração automática com portais é avaliada por escopo. Corretor autônomo segue a mesma estrutura? Sim: o conteúdo muda para a carteira e os bairros do corretor, mantendo busca, página de imóvel, captação e depoimentos. Vocês garantem vendas pelo Google? Não prometemos posição nem volume; entregamos estrutura, conteúdo e divulgação contínua para disputar as buscas de imóvel e bairro. Como começo? Pelo WhatsApp (41) 99272-1004, contando seus bairros fortes e quantos imóveis tem na carteira.",
+      },
+    ],
+    question: "Quanto custa um site para imobiliária em Curitiba?",
+    answer:
+      "Na GF10, o site profissional para imobiliárias e corretores custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação contínua com páginas por tipo de imóvel e bairro parte de R$ 220/mês, com mínimo de 11 localidades. Integração automática com portais, CRM imobiliário e tour virtual 360° são avaliados por escopo.",
+  },
+  {
+    slug: "criacao-de-sites-em-campina-grande-do-sul",
+    title: "Criação de sites em Campina Grande do Sul e na Região Metropolitana de Curitiba",
+    description:
+      "Criação de sites em Campina Grande do Sul: site profissional por R$ 1.680 com 60 meses de hospedagem e divulgação a partir de R$ 220/mês em 11 localidades.",
+    intro:
+      "Campina Grande do Sul é uma das cidades que mais crescem na Região Metropolitana de Curitiba — 47.825 moradores no Censo 2022, às margens da BR-116, caminho entre a capital e São Paulo, vizinha de Quatro Barras, Colombo, Pinhais e Curitiba. A GF10 cria sites profissionais para empresas de Campina Grande do Sul com atendimento remoto, conteúdo por serviço e por área real de atendimento e contato direto pelo WhatsApp, para quem pesquisa pelo seu serviço na cidade encontrar uma página clara, com preço quando ele existe e caminho curto para pedir orçamento.",
+    related: "sites-e-landing-pages",
+    sections: [
+      {
+        title: "Site para quem vende e atende em Campina Grande do Sul",
+        text: "Quem procura um serviço em Campina Grande do Sul quer saber se você atende no bairro dele, o que está incluído e como falar com você. O site organiza isso por serviço e por cobertura real: Centro (Sede), Jardim Paulista — o bairro mais populoso, de comércio e serviços fortes —, Jardim Araçatuba, Jardim Graciosa, Jardim Eugênia Maria, Jardim Nezita, Jardim Santa Rosa, Santa Rita, Santa Angelina, Jardim João Paulo II, Jardim Diamante, Nova Campina, Timbu, Paiol de Baixo e demais bairros e localidades onde sua empresa realmente trabalha, sem inventar unidade onde não existe. Para o comércio do Jardim Paulista e do Centro, o site apresenta produtos, horários e o caminho direto para o WhatsApp; para prestadores que atendem Campina Grande do Sul, Quatro Barras, Colombo e Curitiba, apresenta serviços, área atendida e pedido de orçamento com a clareza que o cliente exige antes de chamar.",
+      },
+      {
+        title: "Investimento publicado para empresas de Campina Grande do Sul",
+        text: "O site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. Para continuar aparecendo nas buscas da cidade e da região, a divulgação mensal parte de R$ 220/mês, com mínimo de 11 bairros ou regiões, mantendo páginas e artigos atualizados nas localidades onde sua empresa atende. Lojas virtuais, catálogos, aplicativos e sistemas web são avaliados por escopo antes de qualquer valor. Na cidade há agências locais de marketing, design e tráfego — em geral sem página própria de criação de sites e sem preço de site publicado — e quem atende a região a partir de Curitiba são agências regionais também sem preço específico para Campina Grande do Sul; compare propostas pelo que será entregue: páginas, textos, fotos, quem controla domínio e acessos e o que volta a ser cobrado todo mês.",
+      },
+      {
+        title: "Campina Grande do Sul, Quatro Barras e Curitiba: uma cobertura, várias buscas",
+        text: "Muita empresa de Campina Grande do Sul atende Quatro Barras, Colombo, Pinhais e a capital ao mesmo tempo — o cliente de Curitiba e o de Quatro Barras pesquisam pela cidade onde ele está, e quem mora em Campina Grande do Sul e trabalha em Curitiba pesquisa dos dois lados do caminho da BR-116. O site pode ter páginas próprias para Campina Grande do Sul, Quatro Barras, Colombo, Pinhais e Curitiba, sempre com conteúdo útil e diferente para cada contexto, nunca a mesma página trocando só o nome da cidade. É esse conteúdo contínuo que ajuda o Google e as IAs a entenderem onde você atende e pelo que sua empresa deve ser lembrada.",
+      },
+      {
+        title: "Da BR-116 ao comércio que pesquisa no celular",
+        text: "Campina Grande do Sul cresceu entre a BR-116, os loteamentos novos e as áreas industriais e de serviços da Região Metropolitana, com bairros como o Jardim Paulista concentrando o comércio que atende a cidade inteira. Quem compra — do morador que procura uma loja no Jardim Paulista ou no Centro ao cliente de outra cidade pesquisando um prestador, passando por quem cruza a cidade a caminho de Curitiba ou de São Paulo — confere tudo pelo celular antes de ligar. A empresa que só existe no Instagram e na indicação disputa esse cliente em desvantagem, porque ele não tem referência nenhuma além do Google. O site próprio, com serviços explicados, área atendida e avaliações organizadas, é o que transforma essa busca em primeiro contato com a sua empresa, e não com a do concorrente.",
+      },
+      {
+        title: "Do WhatsApp e das redes sociais para o site próprio",
+        text: "Se hoje os pedidos chegam por indicação, Instagram e WhatsApp, o site entra para organizar o que essas conversas repetem: serviços, exemplos, área atendida, horários e dúvidas frequentes. O link do site vai para o perfil social, para o Perfil da Empresa no Google e para a assinatura das mensagens, e cada página leva ao WhatsApp já dizendo qual serviço despertou interesse e em qual bairro. Você não abandona o que funciona; ganha um endereço próprio que o Google e as IAs conseguem ler, citar e recomendar.",
+      },
+      {
+        title: "Perguntas frequentes de empresas de Campina Grande do Sul",
+        text: "Vocês têm escritório em Campina Grande do Sul? O projeto é conduzido remotamente, com briefing, materiais e aprovações pelo WhatsApp, o que funciona igual para Campina Grande do Sul e para qualquer cidade da região, sem confundir cobertura com presença física. Preciso de uma página para cada bairro? Só onde há atendimento real e conteúdo próprio; começamos pelas localidades prioritárias. O site aparece no Google? Trabalhamos estrutura, conteúdo e divulgação contínua para disputar as buscas, sem prometer posição. Como começo? Pelo WhatsApp (41) 99272-1004, contando seu serviço e as cidades que atende.",
+      },
+    ],
+    question: "Quanto custa criar um site em Campina Grande do Sul?",
+    answer:
+      "Na GF10, o site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação mensal por bairros e regiões parte de R$ 220/mês, com mínimo de 11 localidades.",
+  },
 
 ];
 

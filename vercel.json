@@ -5,6 +5,16 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/site-para-imobiliarias-em-curitiba",
+      "destination": "/guias/site-para-imobiliarias-em-curitiba",
+      "permanent": true
+    },
+    {
+      "source": "/criacao-de-sites-em-campina-grande-do-sul",
+      "destination": "/guias/criacao-de-sites-em-campina-grande-do-sul",
+      "permanent": true
+    },
+    {
       "source": "/site-para-academias-em-curitiba",
       "destination": "/guias/site-para-academias-em-curitiba",
       "permanent": true

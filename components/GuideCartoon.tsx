@@ -401,6 +401,42 @@ const stories: Record<
       ],
     ],
   },
+  "site-para-imobiliarias-em-curitiba": {
+    asset: "site-para-imobiliarias-curitiba",
+    alt: "Corretor de imóveis mostrando o site da imobiliária no tablet para um casal dentro de um apartamento em Curitiba, com a cidade ao fundo. GF10, criação de sites, WhatsApp (41) 99272-1004, Curitiba – PR, atendimento remoto.",
+    steps: [
+      [
+        "Lead com contexto",
+        "O interessado chama no WhatsApp já informando o código do imóvel, se é compra ou locação e o bairro pretendido.",
+      ],
+      [
+        "Investimento claro",
+        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+      ],
+      [
+        "Imóvel + bairro",
+        "Catálogo e artigos por tipo de imóvel e bairro fazem a imobiliária aparecer quando o cliente pesquisa onde quer morar.",
+      ],
+    ],
+  },
+  "criacao-de-sites-em-campina-grande-do-sul": {
+    asset: "criacao-de-sites-campina-grande-do-sul",
+    alt: "Comerciante em frente à loja em rua comercial de Campina Grande do Sul com o celular na mão, mostrando o site da empresa. GF10, criação de sites, WhatsApp (41) 99272-1004, Curitiba – PR, atendimento remoto.",
+    steps: [
+      [
+        "Sua cidade, sua página",
+        "Conteúdo por serviço e por área real de atendimento em Campina Grande do Sul e na Região Metropolitana.",
+      ],
+      [
+        "Investimento claro",
+        "Site profissional por R$ 1.680 com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão.",
+      ],
+      [
+        "Pedido pelo WhatsApp",
+        "O visitante confirma a cobertura e inicia a conversa já com o serviço e o bairro na mensagem.",
+      ],
+    ],
+  },
 };
 
 export default function GuideCartoon({ slug }: { slug: string }) {
